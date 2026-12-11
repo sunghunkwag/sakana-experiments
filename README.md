@@ -31,7 +31,7 @@ Each run folder holds its code, raw results, protocol, frozen hashes and, where 
 
 ## Continuing the series
 
-New experiments are added as new folders (T54, T55, …) and committed directly to `main`. Earlier run folders are not modified.
+New experiments are added as new folders (T54, T55, …) and committed directly to `main`. Earlier run folders are not modified. The series stopped after T54 by the owner's decision of 2026-12-11.
 
 ---
 

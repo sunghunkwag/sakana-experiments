@@ -1,0 +1,1 @@
+Not run: the Sakana T-series stopped after T54 by the owner's decision of 2026-12-11 (21:09 KST), before this pre-registration was run; no T55 results had been committed when this note was added (2026-12-11 21:30 KST).
