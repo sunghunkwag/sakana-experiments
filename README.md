@@ -1,6 +1,6 @@
 # sakana-experiments
 
-Reproduction bundles for a series of small synthetic-task experiments: the Sakana T-series (T1–T53), Theta continual-learning and meta-RL audits, and bounded rule-exploration runs.
+Reproduction bundles for a series of small synthetic-task experiments: the Sakana T-series (T1–T54), Theta continual-learning and meta-RL audits, and bounded rule-exploration runs.
 
 These are synthetic-task experiments. They do not demonstrate general intelligence or recursive self-improvement.
 
@@ -8,7 +8,7 @@ Independent work, not affiliated with Sakana AI. Runs that build on upstream Sak
 
 ## Layout
 
-- `01_sakana/` — early experiment groups (T1–T5, packaged separately) and the individual runs T6–T53.
+- `01_sakana/` — early experiment groups (T1–T5, packaged separately) and the individual runs T6–T54.
 - `02_theta/` — Theta continual learning, transfer and meta-RL; JEPA–CfC coupling and latent-space audits. The full official Theta checkpoints are not included because of their size; each audit documents the official download and version check, and includes the locally generated weight deltas.
 - `03_rule_exploration/` — bounded rule search and inheritance runs.
 - `00_README_ko.md` — the original Korean overview of the bundle.
@@ -18,6 +18,7 @@ Each run folder holds its code, raw results, protocol, frozen hashes and, where 
 
 ## Latest findings
 
+- **T54** (`01_sakana/sakana_t54_signal_ceiling/`): pre-registered, results pending. Asks whether the repeated meta-gate failures (T50–T53) come from the gate's ceiling, the selection signal, or the carry mechanism, using T53's fixture with four selection signals and two menus.
 - **T53** (`01_sakana/sakana_t53_calibration_choice/`): calibration helps only when it probes the mechanism that will be used. Late carry vs. wipe: +5.65% relative, paired bootstrap CI [−0.18941, +0.28751]; 0/6 joint, growth −7.00 pp. No promotion; not evidence for RSI.
 - **T52**: after returning to the original condition, a real change and interference that produce the same observation still could not be told apart.
 - **JEPA–CfC–Theta, 384-dim latent**: error right after a task switch 0.447 (8-dim latent 0.444; plain update 0.400). Lower is better.
