@@ -18,7 +18,7 @@ Each run folder holds its code, raw results, protocol, frozen hashes and, where 
 
 ## Latest findings
 
-- **T54** (`01_sakana/sakana_t54_signal_ceiling/`): pre-registered, results pending. Asks whether the repeated meta-gate failures (T50–T53) come from the gate's ceiling, the selection signal, or the carry mechanism, using T53's fixture with four selection signals and two menus.
+- **T54** (`01_sakana/sakana_t54_signal_ceiling/`): primary gate **failed**; classification "signal-bound beyond eight unbiased support worlds". In T53's 13-recipe menu the dev-fixed recipe is already the best late recipe (ceiling 0.0% on 262,144 oracle worlds), so T50–T53's comparison with it was unwinnable. With a perfect (non-deployable) signal, carry beats wipe late by 23.4% (21/24 seeds); with eight unbiased support worlds by 19.2% but in only 18/24 seeds (20 required); with T53's one-world proxy by −1.7%. Even with the perfect signal, carry stays 6.3% above the best fixed recipe. No promotion; not evidence for RSI.
 - **T53** (`01_sakana/sakana_t53_calibration_choice/`): calibration helps only when it probes the mechanism that will be used. Late carry vs. wipe: +5.65% relative, paired bootstrap CI [−0.18941, +0.28751]; 0/6 joint, growth −7.00 pp. No promotion; not evidence for RSI.
 - **T52**: after returning to the original condition, a real change and interference that produce the same observation still could not be told apart.
 - **JEPA–CfC–Theta, 384-dim latent**: error right after a task switch 0.447 (8-dim latent 0.444; plain update 0.400). Lower is better.
