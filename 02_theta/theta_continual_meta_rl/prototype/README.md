@@ -1,0 +1,23 @@
+# Theta continual/transfer/meta-RL CPU prototype
+Official code: [ThetaTokenizer, pinned](https://github.com/weightspacelabs/theta/blob/7953fb4206bb00522661e397c56a4da22c9bd74d/src/theta/tokenizer.py), vendored unmodified with the upstream MIT license. In particular, valid weight values are selected by mask and not by padding; undoing tokenization requires the matching reference shape and positions. Wide, packed and nonfloating buffer behavior is tested. The source training policies and their update samples actually pass through this tokenizer. The rank-6 internal basis is local PCA, **not** Theta latent embeddings; the experiment neither downloads nor loads trained Theta parameters. [Official Train notebook](https://github.com/weightspacelabs/theta/blob/7953fb4206bb00522661e397c56a4da22c9bd74d/notebooks/train.ipynb) is the relevant implementation reference for a future learned-Theta swap: freeze Theta, differentiate the decoder with respect to the latent and call the target model functionally. The public inference pipeline wrapper's decode is decorated for inference only and is not a drop-in training route. For a custom state dict the supported LAPE layer entries or explicit embeddings need to be checked before loading.
+ 
+## What actually ran
+- Base policy uses REINFORCE in an 8-step corridor task. A single policy is updated online across a stream. The optional replay operator distills action probabilities on saved policy observations, never sees old test trajectories, and retains at most eight teacher snapshots. Transfer is an initialization from 16 source policies; the latent arm restricts updates to learned source weight-delta directions.
+- Meta controller learns tabular Q across distinct training tasks to choose dense, subspace, or distillation-regularized update. It conditions on progress, cue and previous return when applying its frozen rule to test tasks. These are meta-actions in a sequential process: current round rollout is scored before its update and the selected update affects subsequent rollouts. This is a coarse, partially observable meta-state; it is not demonstrated general meta-RL or recursive improvement. The three fixed actions and random/cue-reversed controls use the same number of base episodes per task, but the meta controller costs separate pretraining and fixed replay does extra per-step arithmetic.
+- Three independent initialization/random-stream seeds, 24 fixed audit tasks/seed, common evaluation random numbers within each seed. Evaluation uses mean episodic return (higher better). The last eight audit-task IDs use an anti-cue shift; since the simulator occasionally rolls a matching cue by design, these are shift-distribution tasks, not all contradictory.
+ 
+## Results: held-out task stream
+| Rule | Return after 4 episodes | Return after 20 | Mean best-past minus final old-task return ↓ | Late shift return after 20 |
+|---|---:|---:|---:|---:|
+| Scratch + dense | 1.1370 | 1.2275 | .00164 | -.01963 |
+| Source initialization + dense (dev-fixed winner) | 1.2341 | 1.2303 | .00767 | -.00939 |
+| Source initialization + fixed PCA subspace | 1.2596 | 1.2553 | .00983 | .06667 |
+| Source initialization + fixed policy replay | 1.2324 | 1.2298 | .00629 | -.00916 |
+| Meta Q-controller | 1.2378 | 1.2354 | .00389 | .00520 |
+| Shuffled cue and return bins for meta Q | 1.2362 | 1.2424 | .00520 | .01591 |
+| Uniform random operator choice | 1.2339 | 1.2349 | .00601 | -.00612 |
+
+First-audit-task zero-shot mean return: source-init 1.63244 vs scratch -.55515. Strong evidence of fast transfer **in this setup**: mean after four episodes improved vs scratch on 3/3 paired seeds; by 20 episodes difference nearly gone for dense. Prototype runs continual updates; continued retention gain is not established (the forgetting metric is close to zero and can mask insufficient stress; scratch forgetting is smallest). Meta Q did not beat stronger controls; compared to development-selected dense it won on only 1/3 seeds and lost overall to shuffled state and the fixed PCA update. No causal evidence that it learned a superior adaptation rule. Prefer tighter capability-matched tests with contradictory tasks and genuinely delayed information before adding controller complexity. The fixed PCA update is a hypothesis for an independent audit, not a promoted winner selected on the same holdout.
+
+## Reproduce
+Python 3.12, NumPy 2.3.5 and PyTorch 2.15.0+cpu used: `./reproduce.sh`. No internet or checkpoints required once these dependencies are available. See `protocol.md` and `raw/` for preregistered splits, per-task scores and logged meta-actions.

@@ -1,0 +1,9 @@
+https://github.com/facebookresearch/vjepa2.git
+204698b45b3712590f06245fbfba32d3be539812
+a8e7f968aac96ddbb3c681eff40b3242f2825548
+https://github.com/mlech26l/ncps.git
+695ec22d7d1831f2ced67346ef7d2f08c525bd47
+564885f723882dc4b9f8d3046ada152474eb9294
+https://github.com/weightspacelabs/theta.git
+7953fb4206bb00522661e397c56a4da22c9bd74d
+HF revision 1ca50ef01360affdefa2f704371f9d51ba7291d8

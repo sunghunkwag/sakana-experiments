@@ -1,0 +1,1 @@
+Pilot initial serialization failed for a NumPy int64 count. Native conversion only; no changes to protocol, seeds or policies. Failed partial files excluded from ZIP. The three failed output attempts each completed 704 development + evaluation fits before serialization.

@@ -1,0 +1,76 @@
+{
+  "all": {
+    "carry": 28.897290768005927,
+    "wipe": 28.247146819936916,
+    "fixed": 28.52044132894584,
+    "diverse": 28.330392995562743,
+    "sham": 14.638015717441233,
+    "none": 13.569212685747102,
+    "oracle": 30.052047750431203
+  },
+  "early": {
+    "carry": 31.078934466961247,
+    "wipe": 30.103718544857724,
+    "fixed": 30.51366030837111,
+    "diverse": 30.76732294040006,
+    "sham": 16.135709076284098,
+    "none": 15.942454223530545,
+    "oracle": 32.30094677523319
+  },
+  "late": {
+    "carry": 27.23475217256608,
+    "wipe": 26.742597365901453,
+    "fixed": 27.15253912941484,
+    "diverse": 27.525710689254442,
+    "sham": 13.232047447705655,
+    "none": 12.590459183768282,
+    "oracle": 28.82455187060584
+  },
+  "headroom": 1.531606421485364,
+  "ledger": {
+    "carry": {
+      "false_excluded": 83,
+      "useful": 175,
+      "fits": 216,
+      "micro": 27648,
+      "failed": 51
+    },
+    "wipe": {
+      "false_excluded": 82,
+      "useful": 175,
+      "fits": 216,
+      "micro": 27648,
+      "failed": 50
+    },
+    "fixed": {
+      "false_excluded": 83,
+      "useful": 175,
+      "fits": 216,
+      "micro": 27648,
+      "failed": 51
+    },
+    "diverse": {
+      "false_excluded": 84,
+      "useful": 175,
+      "fits": 216,
+      "micro": 27648,
+      "failed": 52
+    },
+    "sham": {
+      "false_excluded": 135,
+      "useful": 175,
+      "fits": 216,
+      "micro": 27648,
+      "failed": 104
+    },
+    "none": {
+      "false_excluded": 128,
+      "useful": 175,
+      "fits": 216,
+      "micro": 27648,
+      "failed": 95
+    }
+  },
+  "simulator_fits": 648,
+  "different_selected": 6
+}

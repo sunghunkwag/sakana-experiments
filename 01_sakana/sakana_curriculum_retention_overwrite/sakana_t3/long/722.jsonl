@@ -1,0 +1,1 @@
+{"seed": 722, "arm": "OL", "accuracy": {"32": {"clean": 0.88671875, "periodic": 0.90625, "burst": 0.88671875, "swap": 0.28515625}, "48": {"clean": 0.80859375, "periodic": 0.8515625, "burst": 0.8359375, "swap": 0.27734375}}, "train_acc_blocks": [], "params": 3561, "updates": 240, "tokens_per_training_run": 38272, "seconds": 0.0031443899999885616}

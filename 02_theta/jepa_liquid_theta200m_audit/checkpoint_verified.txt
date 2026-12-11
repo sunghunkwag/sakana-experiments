@@ -1,0 +1,5 @@
+model/config.json: OK
+model/model.safetensors: OK
+preprocessing/lape_config.json: OK
+preprocessing/lape_index.json: OK
+preprocessing/lape.safetensors: OK

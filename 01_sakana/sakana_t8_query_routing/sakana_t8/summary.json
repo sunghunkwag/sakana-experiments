@@ -1,0 +1,753 @@
+{
+  "avg": {
+    "route": {
+      "3": {
+        "acc": 0.3274739583333333,
+        "wrong_stored_value": 0.6438802083333333,
+        "wrong_outside_memory": 0.028645833333333332,
+        "all_queries_correct": 0.0032552083333333335
+      },
+      "4": {
+        "acc": 0.24226888020833334,
+        "wrong_stored_value": 0.7301432291666666,
+        "wrong_outside_memory": 0.027587890625,
+        "all_queries_correct": 0
+      },
+      "5": {
+        "acc": 0.19967447916666667,
+        "wrong_stored_value": 0.7893229166666667,
+        "wrong_outside_memory": 0.011002604166666666,
+        "all_queries_correct": 0
+      }
+    },
+    "mean": {
+      "3": {
+        "acc": 0.3229166666666667,
+        "wrong_stored_value": 0.6549479166666666,
+        "wrong_outside_memory": 0.022135416666666668,
+        "all_queries_correct": 0.0029296875
+      },
+      "4": {
+        "acc": 0.24137369791666666,
+        "wrong_stored_value": 0.7386881510416666,
+        "wrong_outside_memory": 0.019938151041666668,
+        "all_queries_correct": 0
+      },
+      "5": {
+        "acc": 0.19928385416666666,
+        "wrong_stored_value": 0.7932291666666667,
+        "wrong_outside_memory": 0.007486979166666667,
+        "all_queries_correct": 0
+      }
+    },
+    "wrong": {
+      "3": {
+        "acc": 0.3280164930555556,
+        "wrong_stored_value": 0.6434461805555556,
+        "wrong_outside_memory": 0.028537326388888888,
+        "all_queries_correct": 0.0026041666666666665
+      },
+      "4": {
+        "acc": 0.24080403645833334,
+        "wrong_stored_value": 0.731689453125,
+        "wrong_outside_memory": 0.027506510416666668,
+        "all_queries_correct": 0
+      },
+      "5": {
+        "acc": 0.1982421875,
+        "wrong_stored_value": 0.7908203125,
+        "wrong_outside_memory": 0.0109375,
+        "all_queries_correct": 0
+      }
+    },
+    "last": {
+      "3": {
+        "acc": 0.3333333333333333,
+        "wrong_stored_value": 0.6666666666666666,
+        "wrong_outside_memory": 0,
+        "all_queries_correct": 0
+      },
+      "4": {
+        "acc": 0.25,
+        "wrong_stored_value": 0.75,
+        "wrong_outside_memory": 0,
+        "all_queries_correct": 0
+      },
+      "5": {
+        "acc": 0.2,
+        "wrong_stored_value": 0.8,
+        "wrong_outside_memory": 0,
+        "all_queries_correct": 0
+      }
+    },
+    "oracle": {
+      "3": {
+        "acc": 1,
+        "wrong_stored_value": 0,
+        "wrong_outside_memory": 0,
+        "all_queries_correct": 1
+      },
+      "4": {
+        "acc": 1,
+        "wrong_stored_value": 0,
+        "wrong_outside_memory": 0,
+        "all_queries_correct": 1
+      },
+      "5": {
+        "acc": 1,
+        "wrong_stored_value": 0,
+        "wrong_outside_memory": 0,
+        "all_queries_correct": 1
+      }
+    }
+  },
+  "scores": {
+    "route": [
+      {
+        "3": {
+          "acc": 0.3307291666666667,
+          "wrong_stored_value": 0.6451822916666666,
+          "wrong_outside_memory": 0.024088541666666668,
+          "all_queries_correct": 0
+        },
+        "4": {
+          "acc": 0.2451171875,
+          "wrong_stored_value": 0.734375,
+          "wrong_outside_memory": 0.0205078125,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.201953125,
+          "wrong_stored_value": 0.792578125,
+          "wrong_outside_memory": 0.00546875,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3326822916666667,
+          "wrong_stored_value": 0.6315104166666666,
+          "wrong_outside_memory": 0.035807291666666664,
+          "all_queries_correct": 0.001953125
+        },
+        "4": {
+          "acc": 0.24462890625,
+          "wrong_stored_value": 0.72314453125,
+          "wrong_outside_memory": 0.0322265625,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.196875,
+          "wrong_stored_value": 0.787109375,
+          "wrong_outside_memory": 0.016015625,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3255208333333333,
+          "wrong_stored_value": 0.642578125,
+          "wrong_outside_memory": 0.031901041666666664,
+          "all_queries_correct": 0.00390625
+        },
+        "4": {
+          "acc": 0.2314453125,
+          "wrong_stored_value": 0.72509765625,
+          "wrong_outside_memory": 0.04345703125,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.195703125,
+          "wrong_stored_value": 0.787890625,
+          "wrong_outside_memory": 0.01640625,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.337890625,
+          "wrong_stored_value": 0.6549479166666666,
+          "wrong_outside_memory": 0.007161458333333333,
+          "all_queries_correct": 0.009765625
+        },
+        "4": {
+          "acc": 0.2470703125,
+          "wrong_stored_value": 0.74267578125,
+          "wrong_outside_memory": 0.01025390625,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.205078125,
+          "wrong_stored_value": 0.7890625,
+          "wrong_outside_memory": 0.005859375,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.318359375,
+          "wrong_stored_value": 0.6393229166666666,
+          "wrong_outside_memory": 0.042317708333333336,
+          "all_queries_correct": 0.001953125
+        },
+        "4": {
+          "acc": 0.24365234375,
+          "wrong_stored_value": 0.720703125,
+          "wrong_outside_memory": 0.03564453125,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.197265625,
+          "wrong_stored_value": 0.7953125,
+          "wrong_outside_memory": 0.007421875,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3196614583333333,
+          "wrong_stored_value": 0.6497395833333334,
+          "wrong_outside_memory": 0.030598958333333332,
+          "all_queries_correct": 0.001953125
+        },
+        "4": {
+          "acc": 0.24169921875,
+          "wrong_stored_value": 0.73486328125,
+          "wrong_outside_memory": 0.0234375,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.201171875,
+          "wrong_stored_value": 0.783984375,
+          "wrong_outside_memory": 0.01484375,
+          "all_queries_correct": 0
+        }
+      }
+    ],
+    "mean": [
+      {
+        "3": {
+          "acc": 0.3131510416666667,
+          "wrong_stored_value": 0.6608072916666666,
+          "wrong_outside_memory": 0.026041666666666668,
+          "all_queries_correct": 0.001953125
+        },
+        "4": {
+          "acc": 0.2529296875,
+          "wrong_stored_value": 0.7431640625,
+          "wrong_outside_memory": 0.00390625,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.205078125,
+          "wrong_stored_value": 0.79375,
+          "wrong_outside_memory": 0.001171875,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.328125,
+          "wrong_stored_value": 0.6569010416666666,
+          "wrong_outside_memory": 0.014973958333333334,
+          "all_queries_correct": 0
+        },
+        "4": {
+          "acc": 0.2412109375,
+          "wrong_stored_value": 0.736328125,
+          "wrong_outside_memory": 0.0224609375,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.1984375,
+          "wrong_stored_value": 0.791015625,
+          "wrong_outside_memory": 0.010546875,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3287760416666667,
+          "wrong_stored_value": 0.66796875,
+          "wrong_outside_memory": 0.0032552083333333335,
+          "all_queries_correct": 0.005859375
+        },
+        "4": {
+          "acc": 0.24169921875,
+          "wrong_stored_value": 0.74072265625,
+          "wrong_outside_memory": 0.017578125,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.194140625,
+          "wrong_stored_value": 0.803125,
+          "wrong_outside_memory": 0.002734375,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.333984375,
+          "wrong_stored_value": 0.6516927083333334,
+          "wrong_outside_memory": 0.014322916666666666,
+          "all_queries_correct": 0.005859375
+        },
+        "4": {
+          "acc": 0.236328125,
+          "wrong_stored_value": 0.75146484375,
+          "wrong_outside_memory": 0.01220703125,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.2,
+          "wrong_stored_value": 0.788671875,
+          "wrong_outside_memory": 0.011328125,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.314453125,
+          "wrong_stored_value": 0.638671875,
+          "wrong_outside_memory": 0.046875,
+          "all_queries_correct": 0.001953125
+        },
+        "4": {
+          "acc": 0.23779296875,
+          "wrong_stored_value": 0.7236328125,
+          "wrong_outside_memory": 0.03857421875,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.19921875,
+          "wrong_stored_value": 0.794921875,
+          "wrong_outside_memory": 0.005859375,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3190104166666667,
+          "wrong_stored_value": 0.6536458333333334,
+          "wrong_outside_memory": 0.02734375,
+          "all_queries_correct": 0.001953125
+        },
+        "4": {
+          "acc": 0.23828125,
+          "wrong_stored_value": 0.73681640625,
+          "wrong_outside_memory": 0.02490234375,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.198828125,
+          "wrong_stored_value": 0.787890625,
+          "wrong_outside_memory": 0.01328125,
+          "all_queries_correct": 0
+        }
+      }
+    ],
+    "wrong": [
+      {
+        "3": {
+          "acc": 0.3307291666666667,
+          "wrong_stored_value": 0.6451822916666666,
+          "wrong_outside_memory": 0.024088541666666668,
+          "all_queries_correct": 0
+        },
+        "4": {
+          "acc": 0.2451171875,
+          "wrong_stored_value": 0.734375,
+          "wrong_outside_memory": 0.0205078125,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.201953125,
+          "wrong_stored_value": 0.792578125,
+          "wrong_outside_memory": 0.00546875,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3274739583333333,
+          "wrong_stored_value": 0.6373697916666666,
+          "wrong_outside_memory": 0.03515625,
+          "all_queries_correct": 0.00390625
+        },
+        "4": {
+          "acc": 0.23828125,
+          "wrong_stored_value": 0.7294921875,
+          "wrong_outside_memory": 0.0322265625,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.194921875,
+          "wrong_stored_value": 0.7890625,
+          "wrong_outside_memory": 0.016015625,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3255208333333333,
+          "wrong_stored_value": 0.642578125,
+          "wrong_outside_memory": 0.031901041666666664,
+          "all_queries_correct": 0.00390625
+        },
+        "4": {
+          "acc": 0.2314453125,
+          "wrong_stored_value": 0.72509765625,
+          "wrong_outside_memory": 0.04345703125,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.195703125,
+          "wrong_stored_value": 0.787890625,
+          "wrong_outside_memory": 0.01640625,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3463541666666667,
+          "wrong_stored_value": 0.6458333333333334,
+          "wrong_outside_memory": 0.0078125,
+          "all_queries_correct": 0.00390625
+        },
+        "4": {
+          "acc": 0.244140625,
+          "wrong_stored_value": 0.74609375,
+          "wrong_outside_memory": 0.009765625,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.1984375,
+          "wrong_stored_value": 0.79609375,
+          "wrong_outside_memory": 0.00546875,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.318359375,
+          "wrong_stored_value": 0.6399739583333334,
+          "wrong_outside_memory": 0.041666666666666664,
+          "all_queries_correct": 0.001953125
+        },
+        "4": {
+          "acc": 0.244140625,
+          "wrong_stored_value": 0.72021484375,
+          "wrong_outside_memory": 0.03564453125,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.197265625,
+          "wrong_stored_value": 0.7953125,
+          "wrong_outside_memory": 0.007421875,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3196614583333333,
+          "wrong_stored_value": 0.6497395833333334,
+          "wrong_outside_memory": 0.030598958333333332,
+          "all_queries_correct": 0.001953125
+        },
+        "4": {
+          "acc": 0.24169921875,
+          "wrong_stored_value": 0.73486328125,
+          "wrong_outside_memory": 0.0234375,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.201171875,
+          "wrong_stored_value": 0.783984375,
+          "wrong_outside_memory": 0.01484375,
+          "all_queries_correct": 0
+        }
+      }
+    ],
+    "last": [
+      {
+        "3": {
+          "acc": 0.3333333333333333,
+          "wrong_stored_value": 0.6666666666666666,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "4": {
+          "acc": 0.25,
+          "wrong_stored_value": 0.75,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.2,
+          "wrong_stored_value": 0.8,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3333333333333333,
+          "wrong_stored_value": 0.6666666666666666,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "4": {
+          "acc": 0.25,
+          "wrong_stored_value": 0.75,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.2,
+          "wrong_stored_value": 0.8,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3333333333333333,
+          "wrong_stored_value": 0.6666666666666666,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "4": {
+          "acc": 0.25,
+          "wrong_stored_value": 0.75,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.2,
+          "wrong_stored_value": 0.8,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3333333333333333,
+          "wrong_stored_value": 0.6666666666666666,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "4": {
+          "acc": 0.25,
+          "wrong_stored_value": 0.75,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.2,
+          "wrong_stored_value": 0.8,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3333333333333333,
+          "wrong_stored_value": 0.6666666666666666,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "4": {
+          "acc": 0.25,
+          "wrong_stored_value": 0.75,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.2,
+          "wrong_stored_value": 0.8,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        }
+      },
+      {
+        "3": {
+          "acc": 0.3333333333333333,
+          "wrong_stored_value": 0.6666666666666666,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "4": {
+          "acc": 0.25,
+          "wrong_stored_value": 0.75,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        },
+        "5": {
+          "acc": 0.2,
+          "wrong_stored_value": 0.8,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 0
+        }
+      }
+    ],
+    "oracle": [
+      {
+        "3": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "4": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "5": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        }
+      },
+      {
+        "3": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "4": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "5": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        }
+      },
+      {
+        "3": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "4": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "5": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        }
+      },
+      {
+        "3": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "4": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "5": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        }
+      },
+      {
+        "3": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "4": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "5": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        }
+      },
+      {
+        "3": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "4": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        },
+        "5": {
+          "acc": 1,
+          "wrong_stored_value": 0,
+          "wrong_outside_memory": 0,
+          "all_queries_correct": 1
+        }
+      }
+    ]
+  },
+  "comparisons": {
+    "mean": {
+      "delta": 0.0006429036458333315,
+      "ci95": [
+        -0.002864583333333337,
+        0.0042480468749999944
+      ],
+      "wins": 4
+    },
+    "wrong": {
+      "delta": 0.0014485677083333343,
+      "ci95": [
+        -8.138020833333333e-05,
+        0.0030843098958333363
+      ],
+      "wins": 2
+    },
+    "last": {
+      "delta": -0.004028320312500004,
+      "ci95": [
+        -0.007421875000000008,
+        -0.0011718750000000028
+      ],
+      "wins": 1
+    }
+  },
+  "gate": {
+    "id_seeds": 0,
+    "macro_ood": 0.2209716796875,
+    "promotion": false
+  },
+  "budget": {
+    "params": 5129,
+    "updates": 360,
+    "training_input_positions": 276480,
+    "torch": "2.15.0+cpu"
+  }
+}

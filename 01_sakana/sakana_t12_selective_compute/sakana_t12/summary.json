@@ -1,0 +1,2709 @@
+{
+  "avg": {
+    "macro": {
+      "margin": {
+        "acc": 0.6141927083333333,
+        "rescue": 0.05358072916666667,
+        "harm": 0.022721354166666666,
+        "budget": 0.2
+      },
+      "residual": {
+        "acc": 0.6322265625,
+        "rescue": 0.06399739583333333,
+        "harm": 0.015104166666666667,
+        "budget": 0.2
+      },
+      "learned": {
+        "acc": 0.6255859375,
+        "rescue": 0.05475260416666667,
+        "harm": 0.0125,
+        "budget": 0.2
+      },
+      "cmm": {
+        "acc": 0.6037109375,
+        "rescue": 0.03333333333333333,
+        "harm": 0.012955729166666666,
+        "budget": 0.2
+      },
+      "oracle": {
+        "acc": 0.7120442708333333,
+        "rescue": 0.1287109375,
+        "harm": 0.0,
+        "budget": 0.2
+      },
+      "random": {
+        "acc": 0.6020304361979166,
+        "rescue": 0.03142496744791667,
+        "harm": 0.012727864583333333,
+        "budget": 0.2
+      },
+      "all_fast": {
+        "acc": 0.5833333333333333,
+        "rescue": 0,
+        "harm": 0,
+        "budget": 0
+      },
+      "all_slow": {
+        "acc": 0.6801432291666667,
+        "rescue": 0.16087239583333335,
+        "harm": 0.0640625,
+        "budget": 1
+      }
+    },
+    "0.25": {
+      "margin": {
+        "acc": 0.7063802083333334,
+        "rescue": 0.06341145833333334,
+        "harm": 0.031119791666666667,
+        "budget": 0.2
+      },
+      "residual": {
+        "acc": 0.7307291666666667,
+        "rescue": 0.07682291666666667,
+        "harm": 0.020182291666666668,
+        "budget": 0.2
+      },
+      "learned": {
+        "acc": 0.725,
+        "rescue": 0.06809895833333333,
+        "harm": 0.0171875,
+        "budget": 0.2
+      },
+      "cmm": {
+        "acc": 0.6963541666666666,
+        "rescue": 0.03971354166666667,
+        "harm": 0.017447916666666667,
+        "budget": 0.2
+      },
+      "oracle": {
+        "acc": 0.8253906249999999,
+        "rescue": 0.15130208333333334,
+        "harm": 0.0,
+        "budget": 0.2
+      },
+      "random": {
+        "acc": 0.6942220052083333,
+        "rescue": 0.037736002604166666,
+        "harm": 0.0176025390625,
+        "budget": 0.2
+      },
+      "all_fast": {
+        "acc": 0.6740885416666667,
+        "rescue": 0,
+        "harm": 0,
+        "budget": 0
+      },
+      "all_slow": {
+        "acc": 0.7798177083333333,
+        "rescue": 0.19427083333333334,
+        "harm": 0.08854166666666667,
+        "budget": 1
+      }
+    },
+    "0.5": {
+      "margin": {
+        "acc": 0.5220052083333333,
+        "rescue": 0.04375,
+        "harm": 0.014322916666666668,
+        "budget": 0.2
+      },
+      "residual": {
+        "acc": 0.5337239583333333,
+        "rescue": 0.051171875,
+        "harm": 0.010026041666666666,
+        "budget": 0.2
+      },
+      "learned": {
+        "acc": 0.526171875,
+        "rescue": 0.04140625,
+        "harm": 0.0078125,
+        "budget": 0.2
+      },
+      "cmm": {
+        "acc": 0.5110677083333334,
+        "rescue": 0.026953125,
+        "harm": 0.008463541666666666,
+        "budget": 0.2
+      },
+      "oracle": {
+        "acc": 0.5986979166666666,
+        "rescue": 0.10611979166666667,
+        "harm": 0.0,
+        "budget": 0.2
+      },
+      "random": {
+        "acc": 0.5098388671875,
+        "rescue": 0.02511393229166667,
+        "harm": 0.007853190104166666,
+        "budget": 0.2
+      },
+      "all_fast": {
+        "acc": 0.492578125,
+        "rescue": 0,
+        "harm": 0,
+        "budget": 0
+      },
+      "all_slow": {
+        "acc": 0.58046875,
+        "rescue": 0.12747395833333333,
+        "harm": 0.03958333333333333,
+        "budget": 1
+      }
+    },
+    "4": {
+      "margin": {
+        "acc": 0.7403645833333333,
+        "rescue": 0.05182291666666666,
+        "harm": 0.026953125,
+        "budget": 0.2
+      },
+      "residual": {
+        "acc": 0.7453124999999999,
+        "rescue": 0.04869791666666667,
+        "harm": 0.018880208333333332,
+        "budget": 0.2
+      },
+      "learned": {
+        "acc": 0.7477864583333333,
+        "rescue": 0.04674479166666667,
+        "harm": 0.014453125,
+        "budget": 0.2
+      },
+      "cmm": {
+        "acc": 0.7209635416666667,
+        "rescue": 0.019791666666666666,
+        "harm": 0.014322916666666666,
+        "budget": 0.2
+      },
+      "oracle": {
+        "acc": 0.8078124999999999,
+        "rescue": 0.09231770833333333,
+        "harm": 0.0,
+        "budget": 0.2
+      },
+      "random": {
+        "acc": 0.7192626953125,
+        "rescue": 0.0180908203125,
+        "harm": 0.014322916666666668,
+        "budget": 0.2
+      },
+      "all_fast": {
+        "acc": 0.7154947916666666,
+        "rescue": 0,
+        "harm": 0,
+        "budget": 0
+      },
+      "all_slow": {
+        "acc": 0.7385416666666667,
+        "rescue": 0.09440104166666667,
+        "harm": 0.07135416666666666,
+        "budget": 1
+      }
+    },
+    "5": {
+      "margin": {
+        "acc": 0.48802083333333335,
+        "rescue": 0.055338541666666664,
+        "harm": 0.018489583333333334,
+        "budget": 0.2
+      },
+      "residual": {
+        "acc": 0.5191406249999999,
+        "rescue": 0.079296875,
+        "harm": 0.011328125,
+        "budget": 0.2
+      },
+      "learned": {
+        "acc": 0.5033854166666667,
+        "rescue": 0.06276041666666667,
+        "harm": 0.010546875,
+        "budget": 0.2
+      },
+      "cmm": {
+        "acc": 0.4864583333333333,
+        "rescue": 0.046875,
+        "harm": 0.011588541666666667,
+        "budget": 0.2
+      },
+      "oracle": {
+        "acc": 0.6162760416666666,
+        "rescue": 0.16510416666666666,
+        "harm": 0.0,
+        "budget": 0.2
+      },
+      "random": {
+        "acc": 0.48479817708333334,
+        "rescue": 0.044759114583333336,
+        "harm": 0.0111328125,
+        "budget": 0.2
+      },
+      "all_fast": {
+        "acc": 0.451171875,
+        "rescue": 0,
+        "harm": 0,
+        "budget": 0
+      },
+      "all_slow": {
+        "acc": 0.6217447916666666,
+        "rescue": 0.22734375,
+        "harm": 0.05677083333333333,
+        "budget": 1
+      }
+    }
+  },
+  "scores": [
+    {
+      "global/4/0.25": {
+        "margin": {
+          "acc": 0.6687500000000001,
+          "rescue": 0.05,
+          "harm": 0.059375,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.7,
+          "rescue": 0.0625,
+          "harm": 0.040625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.69375,
+          "rescue": 0.053125,
+          "harm": 0.0375,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.6749999999999999,
+          "rescue": 0.028125,
+          "harm": 0.03125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.84375,
+          "rescue": 0.165625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.6789062499999999,
+          "rescue": 0.0341796875,
+          "harm": 0.0333984375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.678125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.690625,
+          "rescue": 0.184375,
+          "harm": 0.171875,
+          "budget": 1
+        }
+      },
+      "global/4/0.5": {
+        "margin": {
+          "acc": 0.365625,
+          "rescue": 0.021875,
+          "harm": 0.03125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.39687500000000003,
+          "rescue": 0.025,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.371875,
+          "rescue": 0.0125,
+          "harm": 0.015625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.38125,
+          "rescue": 0.01875,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.459375,
+          "rescue": 0.084375,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.3787109375,
+          "rescue": 0.0154296875,
+          "harm": 0.01171875,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.375,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.4,
+          "rescue": 0.084375,
+          "harm": 0.059375,
+          "budget": 1
+        }
+      },
+      "global/5/0.25": {
+        "margin": {
+          "acc": 0.559375,
+          "rescue": 0.075,
+          "harm": 0.03125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.546875,
+          "rescue": 0.05625,
+          "harm": 0.025,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.5625,
+          "rescue": 0.0625,
+          "harm": 0.015625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.553125,
+          "rescue": 0.046875,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.7125,
+          "rescue": 0.196875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.5421875,
+          "rescue": 0.0470703125,
+          "harm": 0.0205078125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.515625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.65,
+          "rescue": 0.24375,
+          "harm": 0.109375,
+          "budget": 1
+        }
+      },
+      "global/5/0.5": {
+        "margin": {
+          "acc": 0.184375,
+          "rescue": 0.009375,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.184375,
+          "rescue": 0.00625,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.19062500000000002,
+          "rescue": 0.0125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.19062500000000002,
+          "rescue": 0.009375,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.25312500000000004,
+          "rescue": 0.06875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.19355468750000002,
+          "rescue": 0.0142578125,
+          "harm": 0.005078125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.184375,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.228125,
+          "rescue": 0.06875,
+          "harm": 0.025,
+          "budget": 1
+        }
+      },
+      "delta/4/0.25": {
+        "margin": {
+          "acc": 0.9625,
+          "rescue": 0.08125,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.9656250000000001,
+          "rescue": 0.08125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.9781249999999999,
+          "rescue": 0.090625,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.9093749999999999,
+          "rescue": 0.021875,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.98125,
+          "rescue": 0.090625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.90546875,
+          "rescue": 0.01796875,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.890625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.965625,
+          "rescue": 0.090625,
+          "harm": 0.015625,
+          "budget": 1
+        }
+      },
+      "delta/4/0.5": {
+        "margin": {
+          "acc": 0.921875,
+          "rescue": 0.053125,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.921875,
+          "rescue": 0.046875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.921875,
+          "rescue": 0.046875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.8875000000000001,
+          "rescue": 0.01875,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.95,
+          "rescue": 0.06875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.8904296875,
+          "rescue": 0.0142578125,
+          "harm": 0.005078125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.88125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.921875,
+          "rescue": 0.06875,
+          "harm": 0.028125,
+          "budget": 1
+        }
+      },
+      "delta/5/0.25": {
+        "margin": {
+          "acc": 0.634375,
+          "rescue": 0.065625,
+          "harm": 0.01875,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.703125,
+          "rescue": 0.121875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.6875,
+          "rescue": 0.10625,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.634375,
+          "rescue": 0.053125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.775,
+          "rescue": 0.1875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.6412109375,
+          "rescue": 0.058203125,
+          "harm": 0.0044921875000000005,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.5875,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.859375,
+          "rescue": 0.296875,
+          "harm": 0.025,
+          "budget": 1
+        }
+      },
+      "delta/5/0.5": {
+        "margin": {
+          "acc": 0.56875,
+          "rescue": 0.06875,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.6,
+          "rescue": 0.096875,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.603125,
+          "rescue": 0.096875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.5718749999999999,
+          "rescue": 0.06875,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.7124999999999999,
+          "rescue": 0.2,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.5669921874999999,
+          "rescue": 0.0595703125,
+          "harm": 0.005078125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.5125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.778125,
+          "rescue": 0.2875,
+          "harm": 0.021875,
+          "budget": 1
+        }
+      }
+    },
+    {
+      "global/4/0.25": {
+        "margin": {
+          "acc": 0.6375,
+          "rescue": 0.04375,
+          "harm": 0.046875,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.65,
+          "rescue": 0.034375,
+          "harm": 0.025,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.66875,
+          "rescue": 0.053125,
+          "harm": 0.025,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.6468750000000001,
+          "rescue": 0.034375,
+          "harm": 0.028125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.78125,
+          "rescue": 0.140625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.641015625,
+          "rescue": 0.0271484375,
+          "harm": 0.0267578125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.640625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.6375,
+          "rescue": 0.140625,
+          "harm": 0.14375,
+          "budget": 1
+        }
+      },
+      "global/4/0.5": {
+        "margin": {
+          "acc": 0.3875,
+          "rescue": 0.028125,
+          "harm": 0.03125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.39687500000000003,
+          "rescue": 0.028125,
+          "harm": 0.021875,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.3875,
+          "rescue": 0.015625,
+          "harm": 0.01875,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.403125,
+          "rescue": 0.01875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.484375,
+          "rescue": 0.09375,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.3923828125,
+          "rescue": 0.0177734375,
+          "harm": 0.016015625,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.390625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.39375,
+          "rescue": 0.09375,
+          "harm": 0.090625,
+          "budget": 1
+        }
+      },
+      "global/5/0.25": {
+        "margin": {
+          "acc": 0.5531250000000001,
+          "rescue": 0.05625,
+          "harm": 0.053125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.596875,
+          "rescue": 0.078125,
+          "harm": 0.03125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.546875,
+          "rescue": 0.0375,
+          "harm": 0.040625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.565625,
+          "rescue": 0.053125,
+          "harm": 0.0375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.74375,
+          "rescue": 0.19375,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.5634765625,
+          "rescue": 0.044921875,
+          "harm": 0.0314453125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.55,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.6625,
+          "rescue": 0.25625,
+          "harm": 0.14375,
+          "budget": 1
+        }
+      },
+      "global/5/0.5": {
+        "margin": {
+          "acc": 0.178125,
+          "rescue": 0.00625,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.190625,
+          "rescue": 0.01875,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.19999999999999998,
+          "rescue": 0.025,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.209375,
+          "rescue": 0.03125,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.284375,
+          "rescue": 0.103125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.198828125,
+          "rescue": 0.0244140625,
+          "harm": 0.0068359375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.18125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.246875,
+          "rescue": 0.103125,
+          "harm": 0.0375,
+          "budget": 1
+        }
+      },
+      "delta/4/0.25": {
+        "margin": {
+          "acc": 0.96875,
+          "rescue": 0.06875,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.9656250000000001,
+          "rescue": 0.065625,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.9750000000000001,
+          "rescue": 0.071875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.9343750000000001,
+          "rescue": 0.025,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.984375,
+          "rescue": 0.075,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.9236328125000001,
+          "rescue": 0.01640625,
+          "harm": 0.0021484375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.909375,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.96875,
+          "rescue": 0.075,
+          "harm": 0.015625,
+          "budget": 1
+        }
+      },
+      "delta/4/0.5": {
+        "margin": {
+          "acc": 0.934375,
+          "rescue": 0.06875,
+          "harm": 0.015625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.925,
+          "rescue": 0.05625,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.921875,
+          "rescue": 0.05,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.9,
+          "rescue": 0.025,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.9562499999999999,
+          "rescue": 0.075,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.8908203124999999,
+          "rescue": 0.0146484375,
+          "harm": 0.005078125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.88125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.9375,
+          "rescue": 0.075,
+          "harm": 0.01875,
+          "budget": 1
+        }
+      },
+      "delta/5/0.25": {
+        "margin": {
+          "acc": 0.64375,
+          "rescue": 0.090625,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.71875,
+          "rescue": 0.153125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.65,
+          "rescue": 0.0875,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.6375000000000001,
+          "rescue": 0.071875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.765625,
+          "rescue": 0.2,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.62890625,
+          "rescue": 0.06640625,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.565625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.878125,
+          "rescue": 0.33125,
+          "harm": 0.01875,
+          "budget": 1
+        }
+      },
+      "delta/5/0.5": {
+        "margin": {
+          "acc": 0.6062500000000001,
+          "rescue": 0.0875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.63125,
+          "rescue": 0.109375,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.59375,
+          "rescue": 0.071875,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.590625,
+          "rescue": 0.06875,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.7250000000000001,
+          "rescue": 0.2,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.58125,
+          "rescue": 0.059375,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.525,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.784375,
+          "rescue": 0.275,
+          "harm": 0.015625,
+          "budget": 1
+        }
+      }
+    },
+    {
+      "global/4/0.25": {
+        "margin": {
+          "acc": 0.671875,
+          "rescue": 0.025,
+          "harm": 0.06875,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.7124999999999999,
+          "rescue": 0.0375,
+          "harm": 0.040625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.740625,
+          "rescue": 0.05625,
+          "harm": 0.03125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.7062499999999999,
+          "rescue": 0.025,
+          "harm": 0.034375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.85625,
+          "rescue": 0.140625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.7048828125,
+          "rescue": 0.02890625,
+          "harm": 0.0396484375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.715625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.678125,
+          "rescue": 0.140625,
+          "harm": 0.178125,
+          "budget": 1
+        }
+      },
+      "global/4/0.5": {
+        "margin": {
+          "acc": 0.415625,
+          "rescue": 0.021875,
+          "harm": 0.021875,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.40937500000000004,
+          "rescue": 0.015625,
+          "harm": 0.021875,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.41875000000000007,
+          "rescue": 0.009375,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.421875,
+          "rescue": 0.015625,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.46875,
+          "rescue": 0.053125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.4126953125,
+          "rescue": 0.0119140625,
+          "harm": 0.01484375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.415625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.4,
+          "rescue": 0.053125,
+          "harm": 0.06875,
+          "budget": 1
+        }
+      },
+      "global/5/0.25": {
+        "margin": {
+          "acc": 0.575,
+          "rescue": 0.028125,
+          "harm": 0.071875,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.640625,
+          "rescue": 0.0625,
+          "harm": 0.040625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.6281249999999999,
+          "rescue": 0.04375,
+          "harm": 0.034375,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.61875,
+          "rescue": 0.0375,
+          "harm": 0.0375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.775,
+          "rescue": 0.15625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.6205078125000001,
+          "rescue": 0.0345703125,
+          "harm": 0.0328125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.61875,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.615625,
+          "rescue": 0.178125,
+          "harm": 0.18125,
+          "budget": 1
+        }
+      },
+      "global/5/0.5": {
+        "margin": {
+          "acc": 0.15625,
+          "rescue": 0.003125,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.16875,
+          "rescue": 0.015625,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.16875,
+          "rescue": 0.0125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.159375,
+          "rescue": 0.003125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.21875,
+          "rescue": 0.0625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.16523437500000002,
+          "rescue": 0.0130859375,
+          "harm": 0.0041015625,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.15625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.2,
+          "rescue": 0.0625,
+          "harm": 0.01875,
+          "budget": 1
+        }
+      },
+      "delta/4/0.25": {
+        "margin": {
+          "acc": 0.9625,
+          "rescue": 0.065625,
+          "harm": 0.015625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.965625,
+          "rescue": 0.059375,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.9656250000000001,
+          "rescue": 0.065625,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.928125,
+          "rescue": 0.01875,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.978125,
+          "rescue": 0.065625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.9203125,
+          "rescue": 0.01171875,
+          "harm": 0.00390625,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.9125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.959375,
+          "rescue": 0.065625,
+          "harm": 0.01875,
+          "budget": 1
+        }
+      },
+      "delta/4/0.5": {
+        "margin": {
+          "acc": 0.9375,
+          "rescue": 0.071875,
+          "harm": 0.01875,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.95,
+          "rescue": 0.075,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.946875,
+          "rescue": 0.075,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.90625,
+          "rescue": 0.028125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.9656250000000001,
+          "rescue": 0.08125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.8951171875,
+          "rescue": 0.015234375,
+          "harm": 0.0044921875000000005,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.884375,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.9375,
+          "rescue": 0.08125,
+          "harm": 0.028125,
+          "budget": 1
+        }
+      },
+      "delta/5/0.25": {
+        "margin": {
+          "acc": 0.640625,
+          "rescue": 0.075,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.6906249999999999,
+          "rescue": 0.121875,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.678125,
+          "rescue": 0.109375,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.621875,
+          "rescue": 0.059375,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.76875,
+          "rescue": 0.196875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.626171875,
+          "rescue": 0.058984375,
+          "harm": 0.0046875,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.571875,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.8375,
+          "rescue": 0.2875,
+          "harm": 0.021875,
+          "budget": 1
+        }
+      },
+      "delta/5/0.5": {
+        "margin": {
+          "acc": 0.60625,
+          "rescue": 0.0875,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.6468749999999999,
+          "rescue": 0.128125,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.6093749999999999,
+          "rescue": 0.090625,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.56875,
+          "rescue": 0.05625,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.721875,
+          "rescue": 0.2,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.5720703125,
+          "rescue": 0.055859375,
+          "harm": 0.0056640625,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.521875,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.771875,
+          "rescue": 0.284375,
+          "harm": 0.034375,
+          "budget": 1
+        }
+      }
+    },
+    {
+      "global/4/0.25": {
+        "margin": {
+          "acc": 0.65625,
+          "rescue": 0.046875,
+          "harm": 0.0625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.678125,
+          "rescue": 0.040625,
+          "harm": 0.034375,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.665625,
+          "rescue": 0.040625,
+          "harm": 0.046875,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.684375,
+          "rescue": 0.03125,
+          "harm": 0.01875,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.809375,
+          "rescue": 0.1375,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.6615234375,
+          "rescue": 0.0271484375,
+          "harm": 0.0375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.671875,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.646875,
+          "rescue": 0.153125,
+          "harm": 0.178125,
+          "budget": 1
+        }
+      },
+      "global/4/0.5": {
+        "margin": {
+          "acc": 0.40625,
+          "rescue": 0.03125,
+          "harm": 0.01875,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.39375,
+          "rescue": 0.021875,
+          "harm": 0.021875,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.39999999999999997,
+          "rescue": 0.01875,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.4,
+          "rescue": 0.0125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.478125,
+          "rescue": 0.084375,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.396875,
+          "rescue": 0.0158203125,
+          "harm": 0.0126953125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.39375,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.425,
+          "rescue": 0.084375,
+          "harm": 0.053125,
+          "budget": 1
+        }
+      },
+      "global/5/0.25": {
+        "margin": {
+          "acc": 0.5625,
+          "rescue": 0.06875,
+          "harm": 0.046875,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.5875,
+          "rescue": 0.078125,
+          "harm": 0.03125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.584375,
+          "rescue": 0.0625,
+          "harm": 0.01875,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.55625,
+          "rescue": 0.04375,
+          "harm": 0.028125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.728125,
+          "rescue": 0.1875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.5556640625,
+          "rescue": 0.0451171875,
+          "harm": 0.030078125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.540625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.615625,
+          "rescue": 0.234375,
+          "harm": 0.159375,
+          "budget": 1
+        }
+      },
+      "global/5/0.5": {
+        "margin": {
+          "acc": 0.21875,
+          "rescue": 0.0125,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.21875,
+          "rescue": 0.009375,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.23125,
+          "rescue": 0.021875,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.22812500000000002,
+          "rescue": 0.0125,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.290625,
+          "rescue": 0.071875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.22187500000000002,
+          "rescue": 0.010546875,
+          "harm": 0.007421875,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.21875,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.246875,
+          "rescue": 0.071875,
+          "harm": 0.04375,
+          "budget": 1
+        }
+      },
+      "delta/4/0.25": {
+        "margin": {
+          "acc": 0.9625,
+          "rescue": 0.071875,
+          "harm": 0.021875,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.96875,
+          "rescue": 0.071875,
+          "harm": 0.015625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.9624999999999999,
+          "rescue": 0.06875,
+          "harm": 0.01875,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.9249999999999999,
+          "rescue": 0.0125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.984375,
+          "rescue": 0.071875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.92109375,
+          "rescue": 0.014453125,
+          "harm": 0.005859375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.9125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.95,
+          "rescue": 0.071875,
+          "harm": 0.034375,
+          "budget": 1
+        }
+      },
+      "delta/4/0.5": {
+        "margin": {
+          "acc": 0.928125,
+          "rescue": 0.05625,
+          "harm": 0.01875,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.946875,
+          "rescue": 0.0625,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.91875,
+          "rescue": 0.03125,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.903125,
+          "rescue": 0.015625,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.95625,
+          "rescue": 0.065625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.896484375,
+          "rescue": 0.0126953125,
+          "harm": 0.0068359375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.890625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.921875,
+          "rescue": 0.065625,
+          "harm": 0.034375,
+          "budget": 1
+        }
+      },
+      "delta/5/0.25": {
+        "margin": {
+          "acc": 0.609375,
+          "rescue": 0.0875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.6624999999999999,
+          "rescue": 0.1375,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.6562499999999999,
+          "rescue": 0.1375,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.603125,
+          "rescue": 0.08125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.7281249999999999,
+          "rescue": 0.2,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.5849609374999999,
+          "rescue": 0.0591796875,
+          "harm": 0.0023437500000000003,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.528125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.846875,
+          "rescue": 0.33125,
+          "harm": 0.0125,
+          "budget": 1
+        }
+      },
+      "delta/5/0.5": {
+        "margin": {
+          "acc": 0.534375,
+          "rescue": 0.065625,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.596875,
+          "rescue": 0.121875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.578125,
+          "rescue": 0.103125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.54375,
+          "rescue": 0.071875,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.68125,
+          "rescue": 0.2,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.53203125,
+          "rescue": 0.0576171875,
+          "harm": 0.0068359375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.48125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.775,
+          "rescue": 0.31875,
+          "harm": 0.025,
+          "budget": 1
+        }
+      }
+    },
+    {
+      "global/4/0.25": {
+        "margin": {
+          "acc": 0.725,
+          "rescue": 0.046875,
+          "harm": 0.0375,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.71875,
+          "rescue": 0.040625,
+          "harm": 0.0375,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.728125,
+          "rescue": 0.034375,
+          "harm": 0.021875,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.709375,
+          "rescue": 0.034375,
+          "harm": 0.040625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.84375,
+          "rescue": 0.128125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.708984375,
+          "rescue": 0.0263671875,
+          "harm": 0.0330078125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.715625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.6875,
+          "rescue": 0.134375,
+          "harm": 0.1625,
+          "budget": 1
+        }
+      },
+      "global/4/0.5": {
+        "margin": {
+          "acc": 0.378125,
+          "rescue": 0.028125,
+          "harm": 0.03125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.378125,
+          "rescue": 0.01875,
+          "harm": 0.021875,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.38437499999999997,
+          "rescue": 0.0125,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.365625,
+          "rescue": 0.00625,
+          "harm": 0.021875,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.459375,
+          "rescue": 0.078125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.37578124999999996,
+          "rescue": 0.0146484375,
+          "harm": 0.0201171875,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.38125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.365625,
+          "rescue": 0.078125,
+          "harm": 0.09375,
+          "budget": 1
+        }
+      },
+      "global/5/0.25": {
+        "margin": {
+          "acc": 0.5375,
+          "rescue": 0.06875,
+          "harm": 0.04375,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.5562499999999999,
+          "rescue": 0.06875,
+          "harm": 0.025,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.5468749999999999,
+          "rescue": 0.059375,
+          "harm": 0.025,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.53125,
+          "rescue": 0.05,
+          "harm": 0.03125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.7124999999999999,
+          "rescue": 0.2,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.5341796875,
+          "rescue": 0.0544921875,
+          "harm": 0.0328125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.5125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.61875,
+          "rescue": 0.26875,
+          "harm": 0.1625,
+          "budget": 1
+        }
+      },
+      "global/5/0.5": {
+        "margin": {
+          "acc": 0.19062500000000002,
+          "rescue": 0.015625,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.184375,
+          "rescue": 0.0125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.20625000000000002,
+          "rescue": 0.028125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.18125000000000002,
+          "rescue": 0.0125,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.25625,
+          "rescue": 0.078125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.1908203125,
+          "rescue": 0.0169921875,
+          "harm": 0.004296875,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.178125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.2375,
+          "rescue": 0.078125,
+          "harm": 0.01875,
+          "budget": 1
+        }
+      },
+      "delta/4/0.25": {
+        "margin": {
+          "acc": 0.9656250000000001,
+          "rescue": 0.05625,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.9625,
+          "rescue": 0.059375,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.96875,
+          "rescue": 0.05625,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.915625,
+          "rescue": 0.00625,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.975,
+          "rescue": 0.059375,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.923828125,
+          "rescue": 0.01171875,
+          "harm": 0.003515625,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.915625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.953125,
+          "rescue": 0.059375,
+          "harm": 0.021875,
+          "budget": 1
+        }
+      },
+      "delta/4/0.5": {
+        "margin": {
+          "acc": 0.9343750000000001,
+          "rescue": 0.065625,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.93125,
+          "rescue": 0.059375,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.93125,
+          "rescue": 0.053125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.884375,
+          "rescue": 0.0125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.946875,
+          "rescue": 0.06875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.8859375,
+          "rescue": 0.01171875,
+          "harm": 0.00390625,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.878125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.921875,
+          "rescue": 0.06875,
+          "harm": 0.025,
+          "budget": 1
+        }
+      },
+      "delta/5/0.25": {
+        "margin": {
+          "acc": 0.6375,
+          "rescue": 0.090625,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.69375,
+          "rescue": 0.140625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.590625,
+          "rescue": 0.04375,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.609375,
+          "rescue": 0.0625,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.753125,
+          "rescue": 0.2,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.61953125,
+          "rescue": 0.06875,
+          "harm": 0.00234375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.553125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.878125,
+          "rescue": 0.340625,
+          "harm": 0.015625,
+          "budget": 1
+        }
+      },
+      "delta/5/0.5": {
+        "margin": {
+          "acc": 0.590625,
+          "rescue": 0.08125,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.6156249999999999,
+          "rescue": 0.10625,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.56875,
+          "rescue": 0.065625,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.553125,
+          "rescue": 0.046875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.7124999999999999,
+          "rescue": 0.2,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.5626953124999999,
+          "rescue": 0.055859375,
+          "harm": 0.0056640625,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.5125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.76875,
+          "rescue": 0.284375,
+          "harm": 0.028125,
+          "budget": 1
+        }
+      }
+    },
+    {
+      "global/4/0.25": {
+        "margin": {
+          "acc": 0.684375,
+          "rescue": 0.05625,
+          "harm": 0.05625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.6749999999999999,
+          "rescue": 0.0375,
+          "harm": 0.046875,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.715625,
+          "rescue": 0.053125,
+          "harm": 0.021875,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.6625,
+          "rescue": 0.025,
+          "harm": 0.046875,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.834375,
+          "rescue": 0.15,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.6798828124999999,
+          "rescue": 0.0283203125,
+          "harm": 0.0328125,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.684375,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.690625,
+          "rescue": 0.159375,
+          "harm": 0.153125,
+          "budget": 1
+        }
+      },
+      "global/4/0.5": {
+        "margin": {
+          "acc": 0.390625,
+          "rescue": 0.009375,
+          "harm": 0.025,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.39375000000000004,
+          "rescue": 0.009375,
+          "harm": 0.021875,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.40625,
+          "rescue": 0.0125,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.38125,
+          "rescue": 0.00625,
+          "harm": 0.03125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.453125,
+          "rescue": 0.046875,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.401953125,
+          "rescue": 0.0095703125,
+          "harm": 0.0138671875,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.40625,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.371875,
+          "rescue": 0.046875,
+          "harm": 0.08125,
+          "budget": 1
+        }
+      },
+      "global/5/0.25": {
+        "margin": {
+          "acc": 0.5437500000000001,
+          "rescue": 0.05,
+          "harm": 0.04375,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.56875,
+          "rescue": 0.059375,
+          "harm": 0.028125,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.575,
+          "rescue": 0.053125,
+          "harm": 0.015625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.5718749999999999,
+          "rescue": 0.059375,
+          "harm": 0.025,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.73125,
+          "rescue": 0.19375,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.558984375,
+          "rescue": 0.0505859375,
+          "harm": 0.0291015625,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.5375,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.65,
+          "rescue": 0.25625,
+          "harm": 0.14375,
+          "budget": 1
+        }
+      },
+      "global/5/0.5": {
+        "margin": {
+          "acc": 0.1875,
+          "rescue": 0.015625,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.18125,
+          "rescue": 0.009375,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.17500000000000002,
+          "rescue": 0.00625,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.178125,
+          "rescue": 0.009375,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.259375,
+          "rescue": 0.08125,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.18828125,
+          "rescue": 0.0177734375,
+          "harm": 0.0076171875,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.178125,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.221875,
+          "rescue": 0.08125,
+          "harm": 0.0375,
+          "budget": 1
+        }
+      },
+      "delta/4/0.25": {
+        "margin": {
+          "acc": 0.9625,
+          "rescue": 0.09375,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.95,
+          "rescue": 0.084375,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.95625,
+          "rescue": 0.0875,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.890625,
+          "rescue": 0.01875,
+          "harm": 0.003125,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.975,
+          "rescue": 0.1,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.891015625,
+          "rescue": 0.01875,
+          "harm": 0.002734375,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.875,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.9625,
+          "rescue": 0.1,
+          "harm": 0.0125,
+          "budget": 1
+        }
+      },
+      "delta/4/0.5": {
+        "margin": {
+          "acc": 0.940625,
+          "rescue": 0.08125,
+          "harm": 0.0125,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.9312499999999999,
+          "rescue": 0.075,
+          "harm": 0.015625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.91875,
+          "rescue": 0.053125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.88125,
+          "rescue": 0.015625,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.9624999999999999,
+          "rescue": 0.090625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.8845703125,
+          "rescue": 0.0173828125,
+          "harm": 0.0046875,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.871875,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.9375,
+          "rescue": 0.090625,
+          "harm": 0.025,
+          "budget": 1
+        }
+      },
+      "delta/5/0.25": {
+        "margin": {
+          "acc": 0.6281249999999999,
+          "rescue": 0.059375,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.6593749999999999,
+          "rescue": 0.090625,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.6749999999999999,
+          "rescue": 0.1,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.621875,
+          "rescue": 0.053125,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.7687499999999999,
+          "rescue": 0.19375,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.625,
+          "rescue": 0.054296875,
+          "harm": 0.004296875,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.575,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.8125,
+          "rescue": 0.2625,
+          "harm": 0.025,
+          "budget": 1
+        }
+      },
+      "delta/5/0.5": {
+        "margin": {
+          "acc": 0.5656249999999999,
+          "rescue": 0.059375,
+          "harm": 0.015625,
+          "budget": 0.2
+        },
+        "residual": {
+          "acc": 0.615625,
+          "rescue": 0.1,
+          "harm": 0.00625,
+          "budget": 0.2
+        },
+        "learned": {
+          "acc": 0.575,
+          "rescue": 0.06875,
+          "harm": 0.015625,
+          "budget": 0.2
+        },
+        "cmm": {
+          "acc": 0.575,
+          "rescue": 0.0625,
+          "harm": 0.009375,
+          "budget": 0.2
+        },
+        "oracle": {
+          "acc": 0.7124999999999999,
+          "rescue": 0.190625,
+          "harm": 0.0,
+          "budget": 0.2
+        },
+        "random": {
+          "acc": 0.5607421874999999,
+          "rescue": 0.0462890625,
+          "harm": 0.0074218750000000005,
+          "budget": 0.2
+        },
+        "all_fast": {
+          "acc": 0.521875,
+          "rescue": 0,
+          "harm": 0,
+          "budget": 0
+        },
+        "all_slow": {
+          "acc": 0.7375,
+          "rescue": 0.253125,
+          "harm": 0.0375,
+          "budget": 1
+        }
+      }
+    }
+  ],
+  "comparisons": {
+    "random": {
+      "mean": 0.02355550130208332,
+      "wins": 6,
+      "ci95": [
+        0.018990071614583326,
+        0.028002929687499994
+      ]
+    },
+    "margin": {
+      "mean": 0.011393229166666666,
+      "wins": 5,
+      "ci95": [
+        0.003710937500000011,
+        0.01835937500000001
+      ]
+    },
+    "residual": {
+      "mean": -0.006640624999999974,
+      "wins": 1,
+      "ci95": [
+        -0.012044270833333334,
+        -0.0012369791666666148
+      ]
+    },
+    "cmm": {
+      "mean": 0.021874999999999995,
+      "wins": 6,
+      "ci95": [
+        0.015299479166666649,
+        0.027083333333333365
+      ]
+    }
+  },
+  "joint_wins": 1,
+  "pass_gate": false,
+  "training": {
+    "steps": 160,
+    "mlp_params": 361,
+    "cmm_params": 3474
+  }
+}

@@ -1,0 +1,1 @@
+Byte-exact raw.json and theta_decoder_delta.pt across full CPU rerun

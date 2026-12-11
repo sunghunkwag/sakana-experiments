@@ -1,0 +1,2 @@
+# Sakana reference benchmark T17
+This archive includes frozen protocol, local code, upstream commits/blob IDs, development pilot, six audit seeds, and exact seed 861 replay. No third-party source is vendored. Python 3.12 with CPU PyTorch 2.15.0 and NumPy 2.3.5 were used. With those installed, run bash reproduce.sh; it clones and pins the two public upstream repositories unless UPSTREAM points at a directory containing cmm/ and plastic/. Run python3 summarize.py reproduced > reproduced/summary.json. For pilot seeds 857–859, use t17.py --pilot (same flags as in reproduce.sh).

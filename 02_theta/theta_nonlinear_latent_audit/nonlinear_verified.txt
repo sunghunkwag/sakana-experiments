@@ -1,0 +1,1 @@
+Verified audit stream counts, raw means and paired wins; 72 online decode/backprop steps per checkpoint, near-aligned initial gradients and nonzero departure from tangent.

@@ -1,0 +1,4 @@
+{"seed": 726, "arm": "SR", "accuracy": {"4": {"clean": 0.3203125}, "8": {"clean": 0.25}}, "train_acc_blocks": [0.18515625, 0.40234375, 0.571875], "params": 3561, "updates": 240, "tokens_per_training_run": 38272, "seconds": 3.076383173999943}
+{"seed": 726, "arm": "OR", "accuracy": {"4": {"clean": 0.80078125}, "8": {"clean": 0.74609375}}, "train_acc_blocks": [0.5, 0.7375, 0.67109375], "params": 3561, "updates": 240, "tokens_per_training_run": 38272, "seconds": 3.2779467610000665}
+{"seed": 726, "arm": "SL", "accuracy": {"4": {"clean": 0.67578125}, "8": {"clean": 0.6171875}}, "train_acc_blocks": [0.371875, 0.834375, 0.87109375], "params": 3561, "updates": 240, "tokens_per_training_run": 38272, "seconds": 3.2818870329999754}
+{"seed": 726, "arm": "OL", "accuracy": {"4": {"clean": 0.86328125}, "8": {"clean": 0.8125}}, "train_acc_blocks": [0.69453125, 0.74921875, 0.84296875], "params": 3561, "updates": 240, "tokens_per_training_run": 38272, "seconds": 3.231443673000058}

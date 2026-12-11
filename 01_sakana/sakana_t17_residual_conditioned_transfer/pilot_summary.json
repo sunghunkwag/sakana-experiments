@@ -1,0 +1,126 @@
+{
+  "all": {
+    "stock": [
+      64.63628494077258,
+      17.395833302806647
+    ],
+    "context_carry": [
+      77.09895877374544,
+      40.22569414228201
+    ],
+    "context_wipe": [
+      77.09895877374544,
+      40.22569414228201
+    ],
+    "global_carry": [
+      74.50694491465886,
+      34.75694430785047
+    ],
+    "context_frozen": [
+      77.20225743121571,
+      40.538194154699646
+    ],
+    "hindsight": [
+      77.37673645218214
+    ]
+  },
+  "early": {
+    "stock": [
+      64.78125039074156,
+      17.708333203982978
+    ],
+    "context_carry": [
+      77.66666726933585,
+      41.52777745491929
+    ],
+    "context_wipe": [
+      77.66666726933585,
+      41.52777745491929
+    ],
+    "global_carry": [
+      75.45486158794827,
+      36.84027759979168
+    ],
+    "context_frozen": [
+      77.74652822150124,
+      42.048610746860504
+    ],
+    "hindsight": [
+      77.97569466961754
+    ]
+  },
+  "late": {
+    "stock": [
+      64.4913194908036,
+      17.083333401630323
+    ],
+    "context_carry": [
+      76.53125027815501,
+      38.92361082964473
+    ],
+    "context_wipe": [
+      76.53125027815501,
+      38.92361082964473
+    ],
+    "global_carry": [
+      73.55902824136946,
+      32.67361101590925
+    ],
+    "context_frozen": [
+      76.65798664093018,
+      39.02777756253878
+    ],
+    "hindsight": [
+      76.77777823474672
+    ]
+  },
+  "confusion": [
+    [
+      24,
+      0,
+      0
+    ],
+    [
+      0,
+      24,
+      0
+    ],
+    [
+      0,
+      0,
+      24
+    ]
+  ],
+  "ledger": {
+    "context_carry": {
+      "failed": 3,
+      "candidate_scores": 2198016,
+      "cmm_sequences": 0,
+      "common_diagnostic_examples": 2304
+    },
+    "context_wipe": {
+      "failed": 3,
+      "candidate_scores": 2198016,
+      "cmm_sequences": 0,
+      "common_diagnostic_examples": 2304
+    },
+    "global_carry": {
+      "failed": 11,
+      "candidate_scores": 2198016,
+      "cmm_sequences": 0,
+      "common_diagnostic_examples": 2304
+    },
+    "context_frozen": {
+      "failed": 24,
+      "candidate_scores": 2198016,
+      "cmm_sequences": 0,
+      "common_diagnostic_examples": 2304
+    }
+  },
+  "trials_per_arm": 144,
+  "seed_ids": [
+    857,
+    858,
+    859
+  ]
+}

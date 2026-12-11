@@ -1,0 +1,65 @@
+{
+  "all": {
+    "carry": 8.30181963854076,
+    "wipe": 8.503249924378368,
+    "random_editor": 6.622822306779485,
+    "fixed": -0.6825449227000173,
+    "uniform": 0.0,
+    "random_cases": -9.315536312846683,
+    "sham": -16.31326465839921,
+    "oracle": 14.328716639135587
+  },
+  "early": {
+    "carry": 9.217799181913039,
+    "wipe": 9.322638742152,
+    "random_editor": 7.2652845128437935,
+    "fixed": 3.60871435526639,
+    "uniform": 0.0,
+    "random_cases": -8.687911776794145,
+    "sham": -18.25884122445825,
+    "oracle": 14.313765389834154
+  },
+  "late": {
+    "carry": 7.654006242356784,
+    "wipe": 8.14602309477467,
+    "random_editor": 6.085618989218565,
+    "fixed": -3.698768706671313,
+    "uniform": 0.0,
+    "random_cases": -9.155079889604574,
+    "sham": -11.386166091867922,
+    "oracle": 15.182671516216468
+  },
+  "headroom": 14.328716639135587,
+  "ledger": {
+    "carry": {
+      "fit": 216,
+      "failed": 83
+    },
+    "wipe": {
+      "fit": 216,
+      "failed": 84
+    },
+    "random_editor": {
+      "fit": 216,
+      "failed": 86
+    },
+    "fixed": {
+      "fit": 72,
+      "failed": 0
+    },
+    "uniform": {
+      "fit": 72,
+      "failed": 0
+    },
+    "random_cases": {
+      "fit": 72,
+      "failed": 0
+    },
+    "sham": {
+      "fit": 72,
+      "failed": 0
+    }
+  },
+  "simulator_eval_fits": 504,
+  "diff_wipe": 19
+}

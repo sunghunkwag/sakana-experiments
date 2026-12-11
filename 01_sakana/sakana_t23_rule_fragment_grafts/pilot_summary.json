@@ -1,0 +1,52 @@
+{
+  "all": {
+    "carry": 9.35329907752596,
+    "wipe": 9.25687595634351,
+    "shuffled": 9.413377172211513,
+    "random": 6.379106098917446,
+    "frozen": 9.768158801428346,
+    "oracle": 10.163191729793457
+  },
+  "early": {
+    "carry": 9.351467219589233,
+    "wipe": 9.351467219589233,
+    "shuffled": 9.472288895471847,
+    "random": 6.950200654648223,
+    "frozen": 9.986670174322695,
+    "oracle": 10.266300152554845
+  },
+  "late": {
+    "carry": 9.227368707575353,
+    "wipe": 9.082734025801678,
+    "shuffled": 9.397875843889137,
+    "random": 5.425787559402495,
+    "frozen": 9.537423505756003,
+    "oracle": 10.00761510707175
+  },
+  "headroom": 0.3950329283651115,
+  "ledger": {
+    "carry": {
+      "fits": 288,
+      "failed": 68
+    },
+    "wipe": {
+      "fits": 288,
+      "failed": 70
+    },
+    "shuffled": {
+      "fits": 288,
+      "failed": 67
+    },
+    "random": {
+      "fits": 288,
+      "failed": 104
+    },
+    "frozen": {
+      "fits": 288,
+      "failed": 63
+    }
+  },
+  "actual_fits_per_phase": 576,
+  "carry_wipe_different_choices": 2,
+  "high_context_episodes": 31
+}

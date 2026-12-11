@@ -1,0 +1,102 @@
+{
+  "headroom": 35.97235312598177,
+  "changed": 0.5555555555555556,
+  "gate": true,
+  "loss": [
+    0.9819444444444451,
+    0.9732638888888897,
+    1.1052083333333345,
+    0.9836805555555563,
+    0.9836805555555563,
+    1.162500000000001
+  ],
+  "parent": 1.6277777777777778,
+  "counts": {
+    "raw": {
+      "cache": 0,
+      "condition": 0,
+      "duplicates": 588,
+      "false": 0,
+      "guard_blocked": 0,
+      "probe": 0,
+      "proof": 0,
+      "reject": 971,
+      "seen": 1044,
+      "skip": 0,
+      "train": 150336
+    },
+    "syntax": {
+      "cache": 0,
+      "condition": 0,
+      "duplicates": 772,
+      "false": 0,
+      "guard_blocked": 0,
+      "probe": 0,
+      "proof": 0,
+      "reject": 483,
+      "seen": 1332,
+      "skip": 0,
+      "train": 80640
+    },
+    "fixed": {
+      "cache": 0,
+      "condition": 102,
+      "duplicates": 307,
+      "false": 0,
+      "guard_blocked": 48,
+      "probe": 17316,
+      "proof": 94770,
+      "reject": 193,
+      "seen": 787,
+      "skip": 218,
+      "train": 37728
+    },
+    "wipe": {
+      "cache": 205,
+      "condition": 203,
+      "duplicates": 391,
+      "false": 0,
+      "guard_blocked": 45,
+      "probe": 23058,
+      "proof": 80280,
+      "reject": 225,
+      "seen": 1064,
+      "skip": 374,
+      "train": 43056
+    },
+    "carry": {
+      "cache": 295,
+      "condition": 234,
+      "duplicates": 412,
+      "false": 0,
+      "guard_blocked": 34,
+      "probe": 24210,
+      "proof": 68940,
+      "reject": 226,
+      "seen": 1125,
+      "skip": 413,
+      "train": 43200
+    },
+    "exact": {
+      "cache": 0,
+      "condition": 56,
+      "duplicates": 179,
+      "false": 0,
+      "guard_blocked": 76,
+      "probe": 0,
+      "proof": 120240,
+      "reject": 133,
+      "seen": 492,
+      "skip": 117,
+      "train": 28224
+    }
+  },
+  "names": [
+    "raw",
+    "syntax",
+    "fixed",
+    "wipe",
+    "carry",
+    "exact"
+  ]
+}

@@ -1,0 +1,7 @@
+# T12: Selective expensive retrieval
+
+This local synthetic study uses the exact two frozen decoders from T11. Learned selectors predict benefit on a separate training set and cannot read the correct answer, load the slow path result, or use actual historical values when choosing histories. Blocks of 40 independent requests are observable together for selection; this does not test immediate single-request deployment. The label-aware 20% oracle is an optimistic reference, never a usable selector.
+
+Use Python 3.12 and PyTorch 2.15.0 CPU with ./reproduce.sh; optional UPSTREAM points to two pinned official source checkouts (see UPSTREAM.json). Only the CMM selector uses neural modules from those pins, with plastic feedback off. The feature MLP and all fixed policies are local. All policies receive the same state/configuration/metadata; they need not have the same internal parameter or preprocessing cost. The CMM reference reads the snapshot and chronology and does not get the pre-engineered ridge features.
+
+The raw results include all-fast and all-slow outcomes for every history and exact selected indices. Online timing exercises only the selected expensive reads and checks those outputs against the offline counterfactual. Timing uses a small first-block sample with six processes concurrently; it includes feature computation and the selection overhead of the implementation, and is not a general hardware claim. The random reference in scoring averages 16 sets of independent draws at the same quota. To rescore without fitting use python3 summarize.py raw.

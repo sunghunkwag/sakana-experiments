@@ -1,0 +1,3297 @@
+{
+  "avg": {
+    "0.25": {
+      "none": {
+        "all": 0.7856770833333333,
+        "key": 0.9438671875,
+        "gain": 0,
+        "harm": 0,
+        "covered": 0.9921875,
+        "given_covered": 0.791925224816479,
+        "fallback": 0
+      },
+      "utility": {
+        "all": 0.889453125,
+        "key": 0.97322265625,
+        "gain": 0.10377604166666667,
+        "harm": 0,
+        "covered": 0.9921875,
+        "given_covered": 0.8964818453449594,
+        "fallback": 0
+      },
+      "entropy": {
+        "all": 0.8774739583333333,
+        "key": 0.9698697916666666,
+        "gain": 0.092578125,
+        "harm": 0.00078125,
+        "covered": 0.9921875,
+        "given_covered": 0.8843952120971561,
+        "fallback": 0
+      },
+      "latest": {
+        "all": 0.7904947916666667,
+        "key": 0.9458463541666666,
+        "gain": 0.0048177083333333336,
+        "harm": 0,
+        "covered": 0.9921875,
+        "given_covered": 0.7967716239160167,
+        "fallback": 0
+      },
+      "cmm": {
+        "all": 0.8111979166666666,
+        "key": 0.95142578125,
+        "gain": 0.026302083333333334,
+        "harm": 0.00078125,
+        "covered": 0.9921875,
+        "given_covered": 0.8176308392913478,
+        "fallback": 0
+      },
+      "passive8": {
+        "all": 0.8627604166666667,
+        "key": 0.9563671875,
+        "gain": 0.09518229166666667,
+        "harm": 0.018098958333333335,
+        "covered": 0.9921875,
+        "given_covered": 0.8694710071221207,
+        "fallback": 0
+      },
+      "random": {
+        "all": 0.80712890625,
+        "key": 0.95011474609375,
+        "gain": 0.021744791666666666,
+        "harm": 0.00029296875000000004,
+        "covered": 0.9921875,
+        "given_covered": 0.8135263264999,
+        "fallback": 0
+      }
+    },
+    "0.5": {
+      "none": {
+        "all": 0.59296875,
+        "key": 0.8694921875,
+        "gain": 0,
+        "harm": 0,
+        "covered": 0.92265625,
+        "given_covered": 0.6233426246652181,
+        "fallback": 0
+      },
+      "utility": {
+        "all": 0.6682291666666667,
+        "key": 0.8989778645833333,
+        "gain": 0.075390625,
+        "harm": 0.00013020833333333333,
+        "covered": 0.92265625,
+        "given_covered": 0.7062164088126155,
+        "fallback": 0
+      },
+      "entropy": {
+        "all": 0.6544270833333333,
+        "key": 0.8958203125,
+        "gain": 0.065625,
+        "harm": 0.004166666666666667,
+        "covered": 0.92265625,
+        "given_covered": 0.6909707053429771,
+        "fallback": 0
+      },
+      "latest": {
+        "all": 0.5990885416666667,
+        "key": 0.87521484375,
+        "gain": 0.006119791666666667,
+        "harm": 0,
+        "covered": 0.92265625,
+        "given_covered": 0.6301645904666712,
+        "fallback": 0
+      },
+      "cmm": {
+        "all": 0.6108072916666667,
+        "key": 0.8759700520833333,
+        "gain": 0.022135416666666664,
+        "harm": 0.004296875,
+        "covered": 0.92265625,
+        "given_covered": 0.642971797587284,
+        "fallback": 0
+      },
+      "passive8": {
+        "all": 0.6770833333333334,
+        "key": 0.8813802083333333,
+        "gain": 0.11484375,
+        "harm": 0.03072916666666667,
+        "covered": 0.92265625,
+        "given_covered": 0.7209803454596251,
+        "fallback": 0
+      },
+      "random": {
+        "all": 0.6089192708333333,
+        "key": 0.8778426106770834,
+        "gain": 0.017220052083333333,
+        "harm": 0.00126953125,
+        "covered": 0.92265625,
+        "given_covered": 0.6410626213779463,
+        "fallback": 0
+      }
+    }
+  },
+  "comp": {
+    "random": {
+      "delta": 0.05930989583333335,
+      "wins": 6,
+      "ci95": [
+        0.0556640625,
+        0.0629557291666667
+      ]
+    },
+    "latest": {
+      "delta": 0.06914062500000001,
+      "wins": 6,
+      "ci95": [
+        0.06588541666666665,
+        0.07213541666666667
+      ]
+    },
+    "entropy": {
+      "delta": 0.013802083333333345,
+      "wins": 6,
+      "ci95": [
+        0.010677083333333356,
+        0.016796875000000006
+      ]
+    }
+  },
+  "joint": 6,
+  "passed": false,
+  "params": 4774,
+  "scores": [
+    {
+      "global/4/0.25": {
+        "none": {
+          "all": 0.696875,
+          "key": 0.91875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.6990595611285266,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.884375,
+          "key": 0.9703125,
+          "gain": 0.1875,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8871473354231975,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.84375,
+          "key": 0.96015625,
+          "gain": 0.146875,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8463949843260188,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.709375,
+          "key": 0.9234375,
+          "gain": 0.0125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7115987460815048,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.734375,
+          "key": 0.93203125,
+          "gain": 0.0375,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7366771159874608,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.859375,
+          "key": 0.94921875,
+          "gain": 0.1625,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8620689655172413,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.7296875,
+          "key": 0.92861328125,
+          "gain": 0.0328125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.731974921630094,
+          "fallback": 0
+        }
+      },
+      "global/4/0.5": {
+        "none": {
+          "all": 0.35625,
+          "key": 0.7859375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.946875,
+          "given_covered": 0.37623762376237624,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.46875,
+          "key": 0.83515625,
+          "gain": 0.1125,
+          "harm": 0,
+          "covered": 0.946875,
+          "given_covered": 0.49504950495049505,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.459375,
+          "key": 0.83046875,
+          "gain": 0.10625,
+          "harm": 0.003125,
+          "covered": 0.946875,
+          "given_covered": 0.48514851485148514,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.3875,
+          "key": 0.80078125,
+          "gain": 0.03125,
+          "harm": 0,
+          "covered": 0.946875,
+          "given_covered": 0.40924092409240925,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.390625,
+          "key": 0.8,
+          "gain": 0.034375,
+          "harm": 0,
+          "covered": 0.946875,
+          "given_covered": 0.41254125412541254,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.59375,
+          "key": 0.84375,
+          "gain": 0.2625,
+          "harm": 0.025,
+          "covered": 0.946875,
+          "given_covered": 0.6270627062706271,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.379296875,
+          "key": 0.80166015625,
+          "gain": 0.024609375,
+          "harm": 0.0015625,
+          "covered": 0.946875,
+          "given_covered": 0.4005775577557756,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.25": {
+        "none": {
+          "all": 0.95625,
+          "key": 0.9875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.95625,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.975,
+          "key": 0.99296875,
+          "gain": 0.01875,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.975,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.965625,
+          "key": 0.990625,
+          "gain": 0.009375,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.965625,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.95625,
+          "key": 0.9875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.95625,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.959375,
+          "key": 0.9890625,
+          "gain": 0.003125,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.959375,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.934375,
+          "key": 0.97890625,
+          "gain": 0.0125,
+          "harm": 0.034375,
+          "covered": 1,
+          "given_covered": 0.934375,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.958984375,
+          "key": 0.98828125,
+          "gain": 0.0027343750000000003,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.958984375,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.5": {
+        "none": {
+          "all": 0.921875,
+          "key": 0.978125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.921875,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.959375,
+          "key": 0.9890625,
+          "gain": 0.0375,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.959375,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.95,
+          "key": 0.9859375,
+          "gain": 0.028125,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.95,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.921875,
+          "key": 0.978125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.921875,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.934375,
+          "key": 0.98203125,
+          "gain": 0.01875,
+          "harm": 0.00625,
+          "covered": 1,
+          "given_covered": 0.934375,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.909375,
+          "key": 0.971875,
+          "gain": 0.034375,
+          "harm": 0.046875,
+          "covered": 1,
+          "given_covered": 0.909375,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.928515625,
+          "key": 0.980078125,
+          "gain": 0.00703125,
+          "harm": 0.000390625,
+          "covered": 1,
+          "given_covered": 0.928515625,
+          "fallback": 0
+        }
+      },
+      "global/5/0.25": {
+        "none": {
+          "all": 0.646875,
+          "key": 0.92125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6529968454258676,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.8125,
+          "key": 0.96,
+          "gain": 0.165625,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8201892744479495,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.79375,
+          "key": 0.956875,
+          "gain": 0.146875,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8012618296529969,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.65,
+          "key": 0.92125,
+          "gain": 0.003125,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6561514195583596,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.68125,
+          "key": 0.931875,
+          "gain": 0.034375,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6876971608832808,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.809375,
+          "key": 0.939375,
+          "gain": 0.1625,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8170347003154574,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.678515625,
+          "key": 0.92953125,
+          "gain": 0.031640625,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6849369085173502,
+          "fallback": 0
+        }
+      },
+      "global/5/0.5": {
+        "none": {
+          "all": 0.24375,
+          "key": 0.750625,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.74375,
+          "given_covered": 0.3277310924369748,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.30625,
+          "key": 0.785625,
+          "gain": 0.0625,
+          "harm": 0,
+          "covered": 0.74375,
+          "given_covered": 0.4117647058823529,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.290625,
+          "key": 0.77875,
+          "gain": 0.046875,
+          "harm": 0,
+          "covered": 0.74375,
+          "given_covered": 0.3907563025210084,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.246875,
+          "key": 0.755,
+          "gain": 0.003125,
+          "harm": 0,
+          "covered": 0.74375,
+          "given_covered": 0.3319327731092437,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.25625,
+          "key": 0.753125,
+          "gain": 0.0125,
+          "harm": 0,
+          "covered": 0.74375,
+          "given_covered": 0.3445378151260504,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.3625,
+          "key": 0.75375,
+          "gain": 0.1375,
+          "harm": 0.01875,
+          "covered": 0.74375,
+          "given_covered": 0.48739495798319327,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.260546875,
+          "key": 0.763671875,
+          "gain": 0.017578125,
+          "harm": 0.00078125,
+          "covered": 0.74375,
+          "given_covered": 0.35031512605042014,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.25": {
+        "none": {
+          "all": 0.840625,
+          "key": 0.94875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.971875,
+          "given_covered": 0.864951768488746,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.921875,
+          "key": 0.9775,
+          "gain": 0.08125,
+          "harm": 0,
+          "covered": 0.971875,
+          "given_covered": 0.9485530546623794,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.9,
+          "key": 0.96875,
+          "gain": 0.065625,
+          "harm": 0.00625,
+          "covered": 0.971875,
+          "given_covered": 0.9260450160771704,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.840625,
+          "key": 0.94875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.971875,
+          "given_covered": 0.864951768488746,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.846875,
+          "key": 0.950625,
+          "gain": 0.009375,
+          "harm": 0.003125,
+          "covered": 0.971875,
+          "given_covered": 0.8713826366559485,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.85,
+          "key": 0.950625,
+          "gain": 0.04375,
+          "harm": 0.034375,
+          "covered": 0.971875,
+          "given_covered": 0.8745980707395499,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.851171875,
+          "key": 0.952421875,
+          "gain": 0.012109375,
+          "harm": 0.0015625,
+          "covered": 0.971875,
+          "given_covered": 0.8758038585209004,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.5": {
+        "none": {
+          "all": 0.765625,
+          "key": 0.929375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.965625,
+          "given_covered": 0.7928802588996764,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.871875,
+          "key": 0.965,
+          "gain": 0.10625,
+          "harm": 0,
+          "covered": 0.965625,
+          "given_covered": 0.9029126213592233,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.8625,
+          "key": 0.963125,
+          "gain": 0.1,
+          "harm": 0.003125,
+          "covered": 0.965625,
+          "given_covered": 0.8932038834951457,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.765625,
+          "key": 0.929375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.965625,
+          "given_covered": 0.7928802588996764,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.8,
+          "key": 0.93875,
+          "gain": 0.0375,
+          "harm": 0.003125,
+          "covered": 0.965625,
+          "given_covered": 0.8284789644012945,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.784375,
+          "key": 0.930625,
+          "gain": 0.059375,
+          "harm": 0.040625,
+          "covered": 0.965625,
+          "given_covered": 0.8122977346278317,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.783203125,
+          "key": 0.935390625,
+          "gain": 0.019140625,
+          "harm": 0.0015625,
+          "covered": 0.965625,
+          "given_covered": 0.811084142394822,
+          "fallback": 0
+        }
+      }
+    },
+    {
+      "global/4/0.25": {
+        "none": {
+          "all": 0.6875,
+          "key": 0.909375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.6896551724137931,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.840625,
+          "key": 0.959375,
+          "gain": 0.153125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8432601880877743,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.809375,
+          "key": 0.9515625,
+          "gain": 0.121875,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8119122257053292,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.7,
+          "key": 0.9140625,
+          "gain": 0.0125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7021943573667712,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.725,
+          "key": 0.921875,
+          "gain": 0.0375,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7272727272727273,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.834375,
+          "key": 0.94296875,
+          "gain": 0.146875,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8369905956112853,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.72734375,
+          "key": 0.921875,
+          "gain": 0.03984375,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7296238244514107,
+          "fallback": 0
+        }
+      },
+      "global/4/0.5": {
+        "none": {
+          "all": 0.425,
+          "key": 0.796875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.921875,
+          "given_covered": 0.4610169491525424,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.540625,
+          "key": 0.8375,
+          "gain": 0.115625,
+          "harm": 0,
+          "covered": 0.921875,
+          "given_covered": 0.5864406779661017,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.525,
+          "key": 0.8375,
+          "gain": 0.10625,
+          "harm": 0.00625,
+          "covered": 0.921875,
+          "given_covered": 0.5694915254237288,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.440625,
+          "key": 0.80859375,
+          "gain": 0.015625,
+          "harm": 0,
+          "covered": 0.921875,
+          "given_covered": 0.47796610169491527,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.45,
+          "key": 0.80390625,
+          "gain": 0.034375,
+          "harm": 0.009375,
+          "covered": 0.921875,
+          "given_covered": 0.488135593220339,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.609375,
+          "key": 0.83828125,
+          "gain": 0.209375,
+          "harm": 0.025,
+          "covered": 0.921875,
+          "given_covered": 0.6610169491525424,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.446484375,
+          "key": 0.8109375,
+          "gain": 0.02421875,
+          "harm": 0.002734375,
+          "covered": 0.921875,
+          "given_covered": 0.4843220338983051,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.25": {
+        "none": {
+          "all": 0.95,
+          "key": 0.98359375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9529780564263323,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.978125,
+          "key": 0.99296875,
+          "gain": 0.028125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9811912225705329,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.971875,
+          "key": 0.99140625,
+          "gain": 0.021875,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9749216300940439,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.95,
+          "key": 0.98359375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9529780564263323,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.959375,
+          "key": 0.98671875,
+          "gain": 0.0125,
+          "harm": 0.003125,
+          "covered": 0.996875,
+          "given_covered": 0.9623824451410659,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.93125,
+          "key": 0.975,
+          "gain": 0.0125,
+          "harm": 0.03125,
+          "covered": 0.996875,
+          "given_covered": 0.9341692789968652,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.95390625,
+          "key": 0.98515625,
+          "gain": 0.00390625,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9568965517241379,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.5": {
+        "none": {
+          "all": 0.9375,
+          "key": 0.98125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9404388714733543,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.95,
+          "key": 0.98671875,
+          "gain": 0.0125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9529780564263323,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.94375,
+          "key": 0.98515625,
+          "gain": 0.0125,
+          "harm": 0.00625,
+          "covered": 0.996875,
+          "given_covered": 0.9467084639498433,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.9375,
+          "key": 0.98125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9404388714733543,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.946875,
+          "key": 0.984375,
+          "gain": 0.009375,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9498432601880877,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.903125,
+          "key": 0.96796875,
+          "gain": 0.00625,
+          "harm": 0.040625,
+          "covered": 0.996875,
+          "given_covered": 0.9059561128526645,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.938671875,
+          "key": 0.9814453125,
+          "gain": 0.0023437500000000003,
+          "harm": 0.0011718750000000002,
+          "covered": 0.996875,
+          "given_covered": 0.9416144200626959,
+          "fallback": 0
+        }
+      },
+      "global/5/0.25": {
+        "none": {
+          "all": 0.625,
+          "key": 0.918125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.6269592476489029,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.81875,
+          "key": 0.9625,
+          "gain": 0.19375,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8213166144200627,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.8125,
+          "key": 0.960625,
+          "gain": 0.190625,
+          "harm": 0.003125,
+          "covered": 0.996875,
+          "given_covered": 0.8150470219435737,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.625,
+          "key": 0.918125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.6269592476489029,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.6625,
+          "key": 0.92625,
+          "gain": 0.040625,
+          "harm": 0.003125,
+          "covered": 0.996875,
+          "given_covered": 0.664576802507837,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.83125,
+          "key": 0.955625,
+          "gain": 0.20625,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8338557993730408,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.661328125,
+          "key": 0.92640625,
+          "gain": 0.036328125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.6634012539184952,
+          "fallback": 0
+        }
+      },
+      "global/5/0.5": {
+        "none": {
+          "all": 0.265625,
+          "key": 0.77375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.80625,
+          "given_covered": 0.32945736434108525,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.3375,
+          "key": 0.80625,
+          "gain": 0.071875,
+          "harm": 0,
+          "covered": 0.80625,
+          "given_covered": 0.4186046511627907,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.3125,
+          "key": 0.80125,
+          "gain": 0.05625,
+          "harm": 0.009375,
+          "covered": 0.80625,
+          "given_covered": 0.3875968992248062,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.26875,
+          "key": 0.7775,
+          "gain": 0.003125,
+          "harm": 0,
+          "covered": 0.80625,
+          "given_covered": 0.3333333333333333,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.296875,
+          "key": 0.78375,
+          "gain": 0.0375,
+          "harm": 0.00625,
+          "covered": 0.80625,
+          "given_covered": 0.3682170542635659,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.446875,
+          "key": 0.8025,
+          "gain": 0.19375,
+          "harm": 0.0125,
+          "covered": 0.80625,
+          "given_covered": 0.5542635658914729,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.285546875,
+          "key": 0.7853125,
+          "gain": 0.02109375,
+          "harm": 0.0011718750000000002,
+          "covered": 0.80625,
+          "given_covered": 0.3541666666666667,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.25": {
+        "none": {
+          "all": 0.871875,
+          "key": 0.960625,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.9875,
+          "given_covered": 0.8829113924050633,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.928125,
+          "key": 0.979375,
+          "gain": 0.05625,
+          "harm": 0,
+          "covered": 0.9875,
+          "given_covered": 0.939873417721519,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.921875,
+          "key": 0.9775,
+          "gain": 0.053125,
+          "harm": 0.003125,
+          "covered": 0.9875,
+          "given_covered": 0.9335443037974683,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.871875,
+          "key": 0.960625,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.9875,
+          "given_covered": 0.8829113924050633,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.890625,
+          "key": 0.965625,
+          "gain": 0.01875,
+          "harm": 0,
+          "covered": 0.9875,
+          "given_covered": 0.9018987341772152,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.85625,
+          "key": 0.953125,
+          "gain": 0.0375,
+          "harm": 0.053125,
+          "covered": 0.9875,
+          "given_covered": 0.8670886075949367,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.88359375,
+          "key": 0.964765625,
+          "gain": 0.013671875,
+          "harm": 0.001953125,
+          "covered": 0.9875,
+          "given_covered": 0.8947784810126582,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.5": {
+        "none": {
+          "all": 0.8,
+          "key": 0.938125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.96875,
+          "given_covered": 0.8258064516129032,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.890625,
+          "key": 0.96875,
+          "gain": 0.090625,
+          "harm": 0,
+          "covered": 0.96875,
+          "given_covered": 0.9193548387096774,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.871875,
+          "key": 0.961875,
+          "gain": 0.078125,
+          "harm": 0.00625,
+          "covered": 0.96875,
+          "given_covered": 0.9,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.8,
+          "key": 0.938125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.96875,
+          "given_covered": 0.8258064516129032,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.81875,
+          "key": 0.944375,
+          "gain": 0.025,
+          "harm": 0.00625,
+          "covered": 0.96875,
+          "given_covered": 0.8451612903225807,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.8,
+          "key": 0.9325,
+          "gain": 0.05625,
+          "harm": 0.05625,
+          "covered": 0.96875,
+          "given_covered": 0.8258064516129032,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.816796875,
+          "key": 0.9440625,
+          "gain": 0.01875,
+          "harm": 0.001953125,
+          "covered": 0.96875,
+          "given_covered": 0.8431451612903226,
+          "fallback": 0
+        }
+      }
+    },
+    {
+      "global/4/0.25": {
+        "none": {
+          "all": 0.709375,
+          "key": 0.92265625,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7115987460815048,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.8375,
+          "key": 0.95859375,
+          "gain": 0.128125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8401253918495298,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.825,
+          "key": 0.95546875,
+          "gain": 0.115625,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8275862068965517,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.715625,
+          "key": 0.9265625,
+          "gain": 0.00625,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7178683385579937,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.746875,
+          "key": 0.93203125,
+          "gain": 0.0375,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7492163009404389,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.828125,
+          "key": 0.940625,
+          "gain": 0.121875,
+          "harm": 0.003125,
+          "covered": 0.996875,
+          "given_covered": 0.8307210031347962,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.737109375,
+          "key": 0.9302734375,
+          "gain": 0.028125,
+          "harm": 0.000390625,
+          "covered": 0.996875,
+          "given_covered": 0.7394200626959248,
+          "fallback": 0
+        }
+      },
+      "global/4/0.5": {
+        "none": {
+          "all": 0.446875,
+          "key": 0.809375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.940625,
+          "given_covered": 0.4750830564784053,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.55,
+          "key": 0.8453125,
+          "gain": 0.103125,
+          "harm": 0,
+          "covered": 0.940625,
+          "given_covered": 0.584717607973422,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.525,
+          "key": 0.8515625,
+          "gain": 0.090625,
+          "harm": 0.0125,
+          "covered": 0.940625,
+          "given_covered": 0.5581395348837209,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.465625,
+          "key": 0.821875,
+          "gain": 0.01875,
+          "harm": 0,
+          "covered": 0.940625,
+          "given_covered": 0.4950166112956811,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.459375,
+          "key": 0.81640625,
+          "gain": 0.025,
+          "harm": 0.0125,
+          "covered": 0.940625,
+          "given_covered": 0.4883720930232558,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.659375,
+          "key": 0.8609375,
+          "gain": 0.225,
+          "harm": 0.0125,
+          "covered": 0.940625,
+          "given_covered": 0.7009966777408638,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.471484375,
+          "key": 0.820703125,
+          "gain": 0.027734375,
+          "harm": 0.003125,
+          "covered": 0.940625,
+          "given_covered": 0.5012458471760797,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.25": {
+        "none": {
+          "all": 0.96875,
+          "key": 0.98828125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9717868338557993,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.984375,
+          "key": 0.99453125,
+          "gain": 0.015625,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.987460815047022,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.978125,
+          "key": 0.99296875,
+          "gain": 0.0125,
+          "harm": 0.003125,
+          "covered": 0.996875,
+          "given_covered": 0.9811912225705329,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.96875,
+          "key": 0.98828125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9717868338557993,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.975,
+          "key": 0.99296875,
+          "gain": 0.009375,
+          "harm": 0.003125,
+          "covered": 0.996875,
+          "given_covered": 0.9780564263322884,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.921875,
+          "key": 0.975,
+          "gain": 0.00625,
+          "harm": 0.053125,
+          "covered": 0.996875,
+          "given_covered": 0.9247648902821317,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.97421875,
+          "key": 0.99111328125,
+          "gain": 0.00625,
+          "harm": 0.00078125,
+          "covered": 0.996875,
+          "given_covered": 0.9772727272727273,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.5": {
+        "none": {
+          "all": 0.940625,
+          "key": 0.9796875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9435736677115988,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.965625,
+          "key": 0.98984375,
+          "gain": 0.025,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9686520376175548,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.95,
+          "key": 0.9859375,
+          "gain": 0.01875,
+          "harm": 0.009375,
+          "covered": 0.996875,
+          "given_covered": 0.9529780564263323,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.940625,
+          "key": 0.9796875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9435736677115988,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.946875,
+          "key": 0.984375,
+          "gain": 0.0125,
+          "harm": 0.00625,
+          "covered": 0.996875,
+          "given_covered": 0.9498432601880877,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.890625,
+          "key": 0.9671875,
+          "gain": 0.0125,
+          "harm": 0.0625,
+          "covered": 0.996875,
+          "given_covered": 0.8934169278996865,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.946484375,
+          "key": 0.9826171875,
+          "gain": 0.006640625,
+          "harm": 0.00078125,
+          "covered": 0.996875,
+          "given_covered": 0.9494514106583072,
+          "fallback": 0
+        }
+      },
+      "global/5/0.25": {
+        "none": {
+          "all": 0.675,
+          "key": 0.923125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6813880126182965,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.821875,
+          "key": 0.960625,
+          "gain": 0.146875,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8296529968454258,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.8125,
+          "key": 0.96,
+          "gain": 0.1375,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8201892744479495,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.678125,
+          "key": 0.92625,
+          "gain": 0.003125,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6845425867507886,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.71875,
+          "key": 0.935625,
+          "gain": 0.04375,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.7255520504731862,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.84375,
+          "key": 0.955,
+          "gain": 0.16875,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8517350157728707,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.705859375,
+          "key": 0.9317187499999999,
+          "gain": 0.03125,
+          "harm": 0.000390625,
+          "covered": 0.990625,
+          "given_covered": 0.7125394321766562,
+          "fallback": 0
+        }
+      },
+      "global/5/0.5": {
+        "none": {
+          "all": 0.221875,
+          "key": 0.763125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.809375,
+          "given_covered": 0.27413127413127414,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.309375,
+          "key": 0.796875,
+          "gain": 0.090625,
+          "harm": 0.003125,
+          "covered": 0.809375,
+          "given_covered": 0.38223938223938225,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.303125,
+          "key": 0.795,
+          "gain": 0.08125,
+          "harm": 0,
+          "covered": 0.809375,
+          "given_covered": 0.3745173745173745,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.228125,
+          "key": 0.771875,
+          "gain": 0.00625,
+          "harm": 0,
+          "covered": 0.809375,
+          "given_covered": 0.28185328185328185,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.24375,
+          "key": 0.770625,
+          "gain": 0.021875,
+          "harm": 0,
+          "covered": 0.809375,
+          "given_covered": 0.30115830115830117,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.39375,
+          "key": 0.783125,
+          "gain": 0.190625,
+          "harm": 0.01875,
+          "covered": 0.809375,
+          "given_covered": 0.4864864864864865,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.24453125,
+          "key": 0.7754687499999999,
+          "gain": 0.023046875,
+          "harm": 0.000390625,
+          "covered": 0.809375,
+          "given_covered": 0.30212355212355213,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.25": {
+        "none": {
+          "all": 0.865625,
+          "key": 0.966875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8738170347003155,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.909375,
+          "key": 0.979375,
+          "gain": 0.04375,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.917981072555205,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.896875,
+          "key": 0.97625,
+          "gain": 0.03125,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.9053627760252366,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.865625,
+          "key": 0.966875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8738170347003155,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.8875,
+          "key": 0.971875,
+          "gain": 0.021875,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8958990536277602,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.85625,
+          "key": 0.9625,
+          "gain": 0.021875,
+          "harm": 0.03125,
+          "covered": 0.990625,
+          "given_covered": 0.8643533123028391,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.87265625,
+          "key": 0.968515625,
+          "gain": 0.00703125,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8809148264984227,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.5": {
+        "none": {
+          "all": 0.753125,
+          "key": 0.9375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.7724358974358975,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.853125,
+          "key": 0.965,
+          "gain": 0.1,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.875,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.83125,
+          "key": 0.95875,
+          "gain": 0.078125,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.8525641025641025,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.753125,
+          "key": 0.9375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.7724358974358975,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.784375,
+          "key": 0.94625,
+          "gain": 0.034375,
+          "harm": 0.003125,
+          "covered": 0.975,
+          "given_covered": 0.8044871794871795,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.784375,
+          "key": 0.93875,
+          "gain": 0.059375,
+          "harm": 0.028125,
+          "covered": 0.975,
+          "given_covered": 0.8044871794871795,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.77265625,
+          "key": 0.94234375,
+          "gain": 0.01953125,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.7924679487179487,
+          "fallback": 0
+        }
+      }
+    },
+    {
+      "global/4/0.25": {
+        "none": {
+          "all": 0.66875,
+          "key": 0.90859375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.670846394984326,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.859375,
+          "key": 0.9640625,
+          "gain": 0.190625,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8620689655172413,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.8375,
+          "key": 0.95859375,
+          "gain": 0.16875,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8401253918495298,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.68125,
+          "key": 0.9140625,
+          "gain": 0.0125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.6833855799373041,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.728125,
+          "key": 0.925,
+          "gain": 0.059375,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7304075235109718,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.85625,
+          "key": 0.953125,
+          "gain": 0.1875,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8589341692789969,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.71015625,
+          "key": 0.9208984375,
+          "gain": 0.04140625,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7123824451410659,
+          "fallback": 0
+        }
+      },
+      "global/4/0.5": {
+        "none": {
+          "all": 0.409375,
+          "key": 0.7859375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.91875,
+          "given_covered": 0.445578231292517,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.50625,
+          "key": 0.83984375,
+          "gain": 0.096875,
+          "harm": 0,
+          "covered": 0.91875,
+          "given_covered": 0.5510204081632653,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.5,
+          "key": 0.83671875,
+          "gain": 0.09375,
+          "harm": 0.003125,
+          "covered": 0.91875,
+          "given_covered": 0.54421768707483,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.425,
+          "key": 0.803125,
+          "gain": 0.015625,
+          "harm": 0,
+          "covered": 0.91875,
+          "given_covered": 0.46258503401360546,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.4125,
+          "key": 0.79140625,
+          "gain": 0.015625,
+          "harm": 0.0125,
+          "covered": 0.91875,
+          "given_covered": 0.4489795918367347,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.603125,
+          "key": 0.82734375,
+          "gain": 0.209375,
+          "harm": 0.015625,
+          "covered": 0.91875,
+          "given_covered": 0.6564625850340136,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.434765625,
+          "key": 0.8037109375,
+          "gain": 0.02734375,
+          "harm": 0.001953125,
+          "covered": 0.91875,
+          "given_covered": 0.4732142857142857,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.25": {
+        "none": {
+          "all": 0.9625,
+          "key": 0.98984375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.9625,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.978125,
+          "key": 0.99453125,
+          "gain": 0.015625,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.978125,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.978125,
+          "key": 0.99453125,
+          "gain": 0.015625,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.978125,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.9625,
+          "key": 0.98984375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.9625,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.971875,
+          "key": 0.9921875,
+          "gain": 0.009375,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.971875,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.9375,
+          "key": 0.9796875,
+          "gain": 0.009375,
+          "harm": 0.034375,
+          "covered": 1,
+          "given_covered": 0.9375,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.96484375,
+          "key": 0.9904296875,
+          "gain": 0.00234375,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.96484375,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.5": {
+        "none": {
+          "all": 0.925,
+          "key": 0.978125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9278996865203761,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.953125,
+          "key": 0.9875,
+          "gain": 0.028125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9561128526645768,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.94375,
+          "key": 0.98359375,
+          "gain": 0.021875,
+          "harm": 0.003125,
+          "covered": 0.996875,
+          "given_covered": 0.9467084639498433,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.925,
+          "key": 0.978125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.9278996865203761,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.934375,
+          "key": 0.98046875,
+          "gain": 0.0125,
+          "harm": 0.003125,
+          "covered": 0.996875,
+          "given_covered": 0.9373040752351097,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.884375,
+          "key": 0.9640625,
+          "gain": 0.015625,
+          "harm": 0.05625,
+          "covered": 0.996875,
+          "given_covered": 0.8871473354231975,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.93203125,
+          "key": 0.98037109375,
+          "gain": 0.007421875,
+          "harm": 0.000390625,
+          "covered": 0.996875,
+          "given_covered": 0.9349529780564263,
+          "fallback": 0
+        }
+      },
+      "global/5/0.25": {
+        "none": {
+          "all": 0.659375,
+          "key": 0.923125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6656151419558359,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.8125,
+          "key": 0.95875,
+          "gain": 0.153125,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8201892744479495,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.79375,
+          "key": 0.954375,
+          "gain": 0.134375,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.8012618296529969,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.66875,
+          "key": 0.92625,
+          "gain": 0.009375,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6750788643533123,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.69375,
+          "key": 0.933125,
+          "gain": 0.034375,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.7003154574132492,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.796875,
+          "key": 0.940625,
+          "gain": 0.1375,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.804416403785489,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.68828125,
+          "key": 0.93125,
+          "gain": 0.02890625,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.694794952681388,
+          "fallback": 0
+        }
+      },
+      "global/5/0.5": {
+        "none": {
+          "all": 0.25,
+          "key": 0.76375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.803125,
+          "given_covered": 0.311284046692607,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.33125,
+          "key": 0.805,
+          "gain": 0.08125,
+          "harm": 0,
+          "covered": 0.803125,
+          "given_covered": 0.41245136186770426,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.31875,
+          "key": 0.8,
+          "gain": 0.071875,
+          "harm": 0.003125,
+          "covered": 0.803125,
+          "given_covered": 0.3968871595330739,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.2625,
+          "key": 0.78,
+          "gain": 0.0125,
+          "harm": 0,
+          "covered": 0.803125,
+          "given_covered": 0.32684824902723736,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.271875,
+          "key": 0.7775,
+          "gain": 0.025,
+          "harm": 0.003125,
+          "covered": 0.803125,
+          "given_covered": 0.33852140077821014,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.3875,
+          "key": 0.781875,
+          "gain": 0.165625,
+          "harm": 0.028125,
+          "covered": 0.803125,
+          "given_covered": 0.48249027237354086,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.268359375,
+          "key": 0.77734375,
+          "gain": 0.01953125,
+          "harm": 0.0011718750000000002,
+          "covered": 0.803125,
+          "given_covered": 0.3341439688715953,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.25": {
+        "none": {
+          "all": 0.88125,
+          "key": 0.965,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.8980891719745223,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.921875,
+          "key": 0.980625,
+          "gain": 0.040625,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.9394904458598726,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.91875,
+          "key": 0.978125,
+          "gain": 0.0375,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.9363057324840764,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.88125,
+          "key": 0.965,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.8980891719745223,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.9,
+          "key": 0.9725,
+          "gain": 0.01875,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.9171974522292994,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.8625,
+          "key": 0.96125,
+          "gain": 0.015625,
+          "harm": 0.034375,
+          "covered": 0.98125,
+          "given_covered": 0.8789808917197452,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.887109375,
+          "key": 0.96796875,
+          "gain": 0.005859375,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.9040605095541402,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.5": {
+        "none": {
+          "all": 0.815625,
+          "key": 0.95,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.8365384615384616,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.8875,
+          "key": 0.971875,
+          "gain": 0.071875,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.9102564102564102,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.86875,
+          "key": 0.96875,
+          "gain": 0.053125,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.8910256410256411,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.815625,
+          "key": 0.95,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.8365384615384616,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.8375,
+          "key": 0.955625,
+          "gain": 0.021875,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.8589743589743589,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.79375,
+          "key": 0.941875,
+          "gain": 0.028125,
+          "harm": 0.05,
+          "covered": 0.975,
+          "given_covered": 0.8141025641025641,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.82265625,
+          "key": 0.95265625,
+          "gain": 0.009375,
+          "harm": 0.0023437500000000003,
+          "covered": 0.975,
+          "given_covered": 0.84375,
+          "fallback": 0
+        }
+      }
+    },
+    {
+      "global/4/0.25": {
+        "none": {
+          "all": 0.65625,
+          "key": 0.90234375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.660377358490566,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.85,
+          "key": 0.9609375,
+          "gain": 0.19375,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.8553459119496856,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.83125,
+          "key": 0.95625,
+          "gain": 0.175,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.8364779874213837,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.66875,
+          "key": 0.90859375,
+          "gain": 0.0125,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.6729559748427673,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.696875,
+          "key": 0.915625,
+          "gain": 0.040625,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.7012578616352201,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.853125,
+          "key": 0.95078125,
+          "gain": 0.196875,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.8584905660377359,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.705078125,
+          "key": 0.91796875,
+          "gain": 0.048828125,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.7095125786163522,
+          "fallback": 0
+        }
+      },
+      "global/4/0.5": {
+        "none": {
+          "all": 0.446875,
+          "key": 0.815625,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.953125,
+          "given_covered": 0.46885245901639344,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.5375,
+          "key": 0.85546875,
+          "gain": 0.090625,
+          "harm": 0,
+          "covered": 0.953125,
+          "given_covered": 0.5639344262295082,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.53125,
+          "key": 0.8546875,
+          "gain": 0.09375,
+          "harm": 0.009375,
+          "covered": 0.953125,
+          "given_covered": 0.5573770491803278,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.45625,
+          "key": 0.8265625,
+          "gain": 0.009375,
+          "harm": 0,
+          "covered": 0.953125,
+          "given_covered": 0.4786885245901639,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.459375,
+          "key": 0.81796875,
+          "gain": 0.01875,
+          "harm": 0.00625,
+          "covered": 0.953125,
+          "given_covered": 0.4819672131147541,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.6375,
+          "key": 0.8546875,
+          "gain": 0.203125,
+          "harm": 0.0125,
+          "covered": 0.953125,
+          "given_covered": 0.6688524590163935,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.472265625,
+          "key": 0.8283203125,
+          "gain": 0.027734375,
+          "harm": 0.0023437500000000003,
+          "covered": 0.953125,
+          "given_covered": 0.4954918032786885,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.25": {
+        "none": {
+          "all": 0.953125,
+          "key": 0.98359375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.953125,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.96875,
+          "key": 0.99140625,
+          "gain": 0.015625,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.96875,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.96875,
+          "key": 0.990625,
+          "gain": 0.015625,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.96875,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.953125,
+          "key": 0.98359375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.953125,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.95625,
+          "key": 0.9859375,
+          "gain": 0.00625,
+          "harm": 0.003125,
+          "covered": 1,
+          "given_covered": 0.95625,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.94375,
+          "key": 0.98046875,
+          "gain": 0.0125,
+          "harm": 0.021875,
+          "covered": 1,
+          "given_covered": 0.94375,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.958203125,
+          "key": 0.98564453125,
+          "gain": 0.005859375,
+          "harm": 0.00078125,
+          "covered": 1,
+          "given_covered": 0.958203125,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.5": {
+        "none": {
+          "all": 0.91875,
+          "key": 0.975,
+          "gain": 0,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.91875,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.953125,
+          "key": 0.9875,
+          "gain": 0.034375,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.953125,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.95,
+          "key": 0.9859375,
+          "gain": 0.03125,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.95,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.91875,
+          "key": 0.975,
+          "gain": 0,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.91875,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.93125,
+          "key": 0.9796875,
+          "gain": 0.0125,
+          "harm": 0,
+          "covered": 1,
+          "given_covered": 0.93125,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.9125,
+          "key": 0.971875,
+          "gain": 0.025,
+          "harm": 0.03125,
+          "covered": 1,
+          "given_covered": 0.9125,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.926953125,
+          "key": 0.97744140625,
+          "gain": 0.00859375,
+          "harm": 0.000390625,
+          "covered": 1,
+          "given_covered": 0.926953125,
+          "fallback": 0
+        }
+      },
+      "global/5/0.25": {
+        "none": {
+          "all": 0.690625,
+          "key": 0.93,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.6927899686520376,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.859375,
+          "key": 0.971875,
+          "gain": 0.16875,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8620689655172413,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.859375,
+          "key": 0.969375,
+          "gain": 0.16875,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.8620689655172413,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.7,
+          "key": 0.933125,
+          "gain": 0.009375,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7021943573667712,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.74375,
+          "key": 0.943125,
+          "gain": 0.053125,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7460815047021944,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.875,
+          "key": 0.96625,
+          "gain": 0.184375,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.877742946708464,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.73125,
+          "key": 0.939921875,
+          "gain": 0.040625,
+          "harm": 0,
+          "covered": 0.996875,
+          "given_covered": 0.7335423197492162,
+          "fallback": 0
+        }
+      },
+      "global/5/0.5": {
+        "none": {
+          "all": 0.2625,
+          "key": 0.7725,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.7875,
+          "given_covered": 0.3333333333333333,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.321875,
+          "key": 0.799375,
+          "gain": 0.059375,
+          "harm": 0,
+          "covered": 0.7875,
+          "given_covered": 0.4087301587301587,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.309375,
+          "key": 0.80375,
+          "gain": 0.046875,
+          "harm": 0,
+          "covered": 0.7875,
+          "given_covered": 0.39285714285714285,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.265625,
+          "key": 0.780625,
+          "gain": 0.003125,
+          "harm": 0,
+          "covered": 0.7875,
+          "given_covered": 0.3373015873015873,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.278125,
+          "key": 0.779375,
+          "gain": 0.015625,
+          "harm": 0,
+          "covered": 0.7875,
+          "given_covered": 0.3531746031746032,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.40625,
+          "key": 0.78125,
+          "gain": 0.153125,
+          "harm": 0.009375,
+          "covered": 0.7875,
+          "given_covered": 0.5158730158730159,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.27734375,
+          "key": 0.7828125,
+          "gain": 0.015625,
+          "harm": 0.00078125,
+          "covered": 0.7875,
+          "given_covered": 0.3521825396825397,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.25": {
+        "none": {
+          "all": 0.83125,
+          "key": 0.948125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.8471337579617835,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.909375,
+          "key": 0.975,
+          "gain": 0.078125,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.9267515923566879,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.890625,
+          "key": 0.96875,
+          "gain": 0.0625,
+          "harm": 0.003125,
+          "covered": 0.98125,
+          "given_covered": 0.9076433121019108,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.83125,
+          "key": 0.948125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.8471337579617835,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.85,
+          "key": 0.95375,
+          "gain": 0.01875,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.8662420382165605,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.84375,
+          "key": 0.943125,
+          "gain": 0.040625,
+          "harm": 0.028125,
+          "covered": 0.98125,
+          "given_covered": 0.8598726114649682,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.843359375,
+          "key": 0.95234375,
+          "gain": 0.0125,
+          "harm": 0.000390625,
+          "covered": 0.98125,
+          "given_covered": 0.8594745222929937,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.5": {
+        "none": {
+          "all": 0.75,
+          "key": 0.9275,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.96875,
+          "given_covered": 0.7741935483870968,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.84375,
+          "key": 0.958125,
+          "gain": 0.09375,
+          "harm": 0,
+          "covered": 0.96875,
+          "given_covered": 0.8709677419354839,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.834375,
+          "key": 0.95625,
+          "gain": 0.0875,
+          "harm": 0.003125,
+          "covered": 0.96875,
+          "given_covered": 0.8612903225806452,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.75,
+          "key": 0.9275,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.96875,
+          "given_covered": 0.7741935483870968,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.778125,
+          "key": 0.935625,
+          "gain": 0.03125,
+          "harm": 0.003125,
+          "covered": 0.96875,
+          "given_covered": 0.8032258064516129,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.784375,
+          "key": 0.933125,
+          "gain": 0.06875,
+          "harm": 0.034375,
+          "covered": 0.96875,
+          "given_covered": 0.8096774193548387,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.769140625,
+          "key": 0.933828125,
+          "gain": 0.019140625,
+          "harm": 0,
+          "covered": 0.96875,
+          "given_covered": 0.7939516129032258,
+          "fallback": 0
+        }
+      }
+    },
+    {
+      "global/4/0.25": {
+        "none": {
+          "all": 0.6375,
+          "key": 0.896875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6435331230283912,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.778125,
+          "key": 0.94140625,
+          "gain": 0.140625,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.7854889589905363,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.771875,
+          "key": 0.9390625,
+          "gain": 0.134375,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.7791798107255521,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.6625,
+          "key": 0.90625,
+          "gain": 0.025,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.668769716088328,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.659375,
+          "key": 0.90546875,
+          "gain": 0.021875,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6656151419558359,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.796875,
+          "key": 0.93203125,
+          "gain": 0.159375,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.804416403785489,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.67265625,
+          "key": 0.9078125,
+          "gain": 0.03515625,
+          "harm": 0,
+          "covered": 0.990625,
+          "given_covered": 0.6790220820189274,
+          "fallback": 0
+        }
+      },
+      "global/4/0.5": {
+        "none": {
+          "all": 0.41875,
+          "key": 0.79453125,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.928125,
+          "given_covered": 0.4511784511784512,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.546875,
+          "key": 0.84609375,
+          "gain": 0.128125,
+          "harm": 0,
+          "covered": 0.928125,
+          "given_covered": 0.5892255892255892,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.528125,
+          "key": 0.84140625,
+          "gain": 0.11875,
+          "harm": 0.009375,
+          "covered": 0.928125,
+          "given_covered": 0.569023569023569,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.440625,
+          "key": 0.8140625,
+          "gain": 0.021875,
+          "harm": 0,
+          "covered": 0.928125,
+          "given_covered": 0.47474747474747475,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.421875,
+          "key": 0.79921875,
+          "gain": 0.01875,
+          "harm": 0.015625,
+          "covered": 0.928125,
+          "given_covered": 0.45454545454545453,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.61875,
+          "key": 0.83203125,
+          "gain": 0.21875,
+          "harm": 0.01875,
+          "covered": 0.928125,
+          "given_covered": 0.6666666666666666,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.44609375,
+          "key": 0.80947265625,
+          "gain": 0.030468750000000003,
+          "harm": 0.003125,
+          "covered": 0.928125,
+          "given_covered": 0.48063973063973064,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.25": {
+        "none": {
+          "all": 0.975,
+          "key": 0.99140625,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.9811320754716981,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.98125,
+          "key": 0.99375,
+          "gain": 0.00625,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.9874213836477987,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.98125,
+          "key": 0.99375,
+          "gain": 0.00625,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.9874213836477987,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.975,
+          "key": 0.99140625,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.9811320754716981,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.975,
+          "key": 0.9921875,
+          "gain": 0.003125,
+          "harm": 0.003125,
+          "covered": 0.99375,
+          "given_covered": 0.9811320754716981,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.934375,
+          "key": 0.975,
+          "gain": 0.003125,
+          "harm": 0.04375,
+          "covered": 0.99375,
+          "given_covered": 0.940251572327044,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.975,
+          "key": 0.99140625,
+          "gain": 0.00078125,
+          "harm": 0.00078125,
+          "covered": 0.99375,
+          "given_covered": 0.9811320754716981,
+          "fallback": 0
+        }
+      },
+      "delta/4/0.5": {
+        "none": {
+          "all": 0.959375,
+          "key": 0.98671875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.9654088050314465,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.978125,
+          "key": 0.99296875,
+          "gain": 0.01875,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.9842767295597484,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.971875,
+          "key": 0.99140625,
+          "gain": 0.015625,
+          "harm": 0.003125,
+          "covered": 0.99375,
+          "given_covered": 0.9779874213836478,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.959375,
+          "key": 0.98671875,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.9654088050314465,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.9625,
+          "key": 0.9890625,
+          "gain": 0.00625,
+          "harm": 0.003125,
+          "covered": 0.99375,
+          "given_covered": 0.9685534591194969,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.921875,
+          "key": 0.971875,
+          "gain": 0.0125,
+          "harm": 0.05,
+          "covered": 0.99375,
+          "given_covered": 0.9276729559748428,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.961328125,
+          "key": 0.98740234375,
+          "gain": 0.0027343750000000003,
+          "harm": 0.00078125,
+          "covered": 0.99375,
+          "given_covered": 0.967374213836478,
+          "fallback": 0
+        }
+      },
+      "global/5/0.25": {
+        "none": {
+          "all": 0.609375,
+          "key": 0.910625,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.6132075471698113,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.803125,
+          "key": 0.95875,
+          "gain": 0.19375,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.8081761006289309,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.8,
+          "key": 0.958125,
+          "gain": 0.190625,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.8050314465408805,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.61875,
+          "key": 0.914375,
+          "gain": 0.009375,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.6226415094339622,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.64375,
+          "key": 0.91875,
+          "gain": 0.034375,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.6477987421383647,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.80625,
+          "key": 0.94125,
+          "gain": 0.2,
+          "harm": 0.003125,
+          "covered": 0.99375,
+          "given_covered": 0.8113207547169812,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.65078125,
+          "key": 0.920625,
+          "gain": 0.04140625,
+          "harm": 0,
+          "covered": 0.99375,
+          "given_covered": 0.6548742138364779,
+          "fallback": 0
+        }
+      },
+      "global/5/0.5": {
+        "none": {
+          "all": 0.2375,
+          "key": 0.760625,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.771875,
+          "given_covered": 0.3076923076923077,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.321875,
+          "key": 0.798125,
+          "gain": 0.084375,
+          "harm": 0,
+          "covered": 0.771875,
+          "given_covered": 0.41700404858299595,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.3,
+          "key": 0.789375,
+          "gain": 0.06875,
+          "harm": 0.00625,
+          "covered": 0.771875,
+          "given_covered": 0.38866396761133604,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.24375,
+          "key": 0.77,
+          "gain": 0.00625,
+          "harm": 0,
+          "covered": 0.771875,
+          "given_covered": 0.3157894736842105,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.25625,
+          "key": 0.769375,
+          "gain": 0.021875,
+          "harm": 0.003125,
+          "covered": 0.771875,
+          "given_covered": 0.3319838056680162,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.375,
+          "key": 0.766875,
+          "gain": 0.15625,
+          "harm": 0.01875,
+          "covered": 0.771875,
+          "given_covered": 0.48582995951417,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.25390625,
+          "key": 0.772734375,
+          "gain": 0.017968750000000002,
+          "harm": 0.0015625,
+          "covered": 0.771875,
+          "given_covered": 0.32894736842105265,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.25": {
+        "none": {
+          "all": 0.8375,
+          "key": 0.954375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.8535031847133758,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.9125,
+          "key": 0.978125,
+          "gain": 0.075,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.9299363057324841,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.896875,
+          "key": 0.973125,
+          "gain": 0.059375,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.9140127388535032,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.8375,
+          "key": 0.954375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.8535031847133758,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.8625,
+          "key": 0.96,
+          "gain": 0.025,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.8789808917197452,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.84375,
+          "key": 0.95125,
+          "gain": 0.034375,
+          "harm": 0.028125,
+          "covered": 0.98125,
+          "given_covered": 0.8598726114649682,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.85,
+          "key": 0.9578125,
+          "gain": 0.0125,
+          "harm": 0,
+          "covered": 0.98125,
+          "given_covered": 0.8662420382165605,
+          "fallback": 0
+        }
+      },
+      "delta/5/0.5": {
+        "none": {
+          "all": 0.759375,
+          "key": 0.93375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.7788461538461539,
+          "fallback": 0
+        },
+        "utility": {
+          "all": 0.853125,
+          "key": 0.9625,
+          "gain": 0.09375,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.875,
+          "fallback": 0
+        },
+        "entropy": {
+          "all": 0.825,
+          "key": 0.9525,
+          "gain": 0.06875,
+          "harm": 0.003125,
+          "covered": 0.975,
+          "given_covered": 0.8461538461538461,
+          "fallback": 0
+        },
+        "latest": {
+          "all": 0.759375,
+          "key": 0.93375,
+          "gain": 0,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.7788461538461539,
+          "fallback": 0
+        },
+        "cmm": {
+          "all": 0.7875,
+          "key": 0.94,
+          "gain": 0.028125,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.8076923076923077,
+          "fallback": 0
+        },
+        "passive8": {
+          "all": 0.7875,
+          "key": 0.935,
+          "gain": 0.053125,
+          "harm": 0.025,
+          "covered": 0.975,
+          "given_covered": 0.8076923076923077,
+          "fallback": 0
+        },
+        "random": {
+          "all": 0.775,
+          "key": 0.9384375,
+          "gain": 0.015625,
+          "harm": 0,
+          "covered": 0.975,
+          "given_covered": 0.7948717948717949,
+          "fallback": 0
+        }
+      }
+    }
+  ]
+}

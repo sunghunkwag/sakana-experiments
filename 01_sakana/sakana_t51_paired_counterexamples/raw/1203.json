@@ -1,0 +1,1586 @@
+[
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Sp",
+          "skip",
+          "Xg"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "formula": {
+        "candidates": [
+          "Sp",
+          "Sg",
+          "Xg"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "random": {
+        "candidates": [
+          "Xg",
+          "Bg",
+          "Sg"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Bg"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Sg",
+          "Xg"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.05748866206339016,
+      "Ag": 0.05748866206339016,
+      "Ap": 0.05748866206339016,
+      "Bd": 0.058833925656792484,
+      "Bg": 0.058833925656792484,
+      "Bp": 0.058833925656792484,
+      "Sd": 0.024437299376371263,
+      "Sg": 0.024437299376371263,
+      "Sp": 0.024437299376371263,
+      "Td": 0.06292623384785274,
+      "Tg": 0.06292623384785274,
+      "Tp": 0.06292623384785274,
+      "Xd": 0.037294214884615706,
+      "Xg": 0.037294214884615706,
+      "Xp": 0.037294214884615706,
+      "factual": 1.5720669131221265,
+      "mismatch": 1.2731346897847953,
+      "oracle": 0.024437299376371263,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Sp",
+          "Sg",
+          "Ag"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Ag"
+      },
+      "formula": {
+        "candidates": [
+          "Sp",
+          "skip",
+          "Ag"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Ag"
+      },
+      "random": {
+        "candidates": [
+          "Ag",
+          "Xd",
+          "Bd"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Ag"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "skip",
+          "Ag"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Ag"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.03600485459743981,
+      "Ag": 0.03600485459743981,
+      "Ap": 0.03600485459743981,
+      "Bd": 0.06912252664941367,
+      "Bg": 0.06912252664941367,
+      "Bp": 0.06912252664941367,
+      "Sd": 0.024862028134868683,
+      "Sg": 0.024862028134868683,
+      "Sp": 0.024862028134868683,
+      "Td": 0.04450708744241396,
+      "Tg": 0.04450708744241396,
+      "Tp": 0.04450708744241396,
+      "Xd": 0.025212525281589605,
+      "Xg": 0.025212525281589605,
+      "Xp": 0.025212525281589605,
+      "factual": 1.0311258881873067,
+      "mismatch": 1.1428487274203225,
+      "oracle": 0.024862028134868683,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Ag",
+          "Ap",
+          "skip"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Ag",
+        "selected": "Ag"
+      },
+      "formula": {
+        "candidates": [
+          "Ag",
+          "skip",
+          "Tp"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Ag",
+        "selected": "Ag"
+      },
+      "random": {
+        "candidates": [
+          "skip",
+          "Ag",
+          "Tp"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Ag"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "skip",
+          "Ag"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.07802030228425293,
+      "Ag": 0.20788988380553722,
+      "Ap": 0.07802030228425293,
+      "Bd": 0.04711565086436231,
+      "Bg": 0.18041104686664447,
+      "Bp": 0.04711565086436231,
+      "Sd": 0.038714931722731674,
+      "Sg": 0.17486607189640585,
+      "Sp": 0.038714931722731674,
+      "Td": 0.05614764983805091,
+      "Tg": 0.18944304584033306,
+      "Tp": 0.05614764983805091,
+      "Xd": 0.039464057761056846,
+      "Xg": 0.17535154192151975,
+      "Xp": 0.039464057761056846,
+      "factual": 1.1729791377476761,
+      "mismatch": 1.0310427175287855,
+      "oracle": 0.038714931722731674,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Ag",
+          "Sg",
+          "Sd"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Ag",
+        "selected": "Ag"
+      },
+      "formula": {
+        "candidates": [
+          "Ag",
+          "Bg",
+          "Sd"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Ag",
+        "selected": "Ag"
+      },
+      "random": {
+        "candidates": [
+          "Sd",
+          "Ag",
+          "Bg"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Ag"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Sd",
+          "Ag"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Ag"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.04527801916742199,
+      "Ag": 0.04527801916742199,
+      "Ap": 0.04527801916742199,
+      "Bd": 0.04118867565339621,
+      "Bg": 0.04118867565339621,
+      "Bp": 0.04118867565339621,
+      "Sd": 0.017156942874905802,
+      "Sg": 0.017156942874905802,
+      "Sp": 0.017156942874905802,
+      "Td": 0.057199116734727655,
+      "Tg": 0.057199116734727655,
+      "Tp": 0.057199116734727655,
+      "Xd": 0.02245901132751943,
+      "Xg": 0.02245901132751943,
+      "Xp": 0.02245901132751943,
+      "factual": 0.6759212565214059,
+      "mismatch": 1.089800909803102,
+      "oracle": 0.017156942874905802,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Ag",
+          "Bg",
+          "Xd"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Ag",
+        "selected": "Ag"
+      },
+      "formula": {
+        "candidates": [
+          "Ag",
+          "skip",
+          "Xd"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Ag",
+        "selected": "Ag"
+      },
+      "random": {
+        "candidates": [
+          "Xd",
+          "Bd",
+          "Bp"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Bd"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Bp",
+          "Xd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.05207431958649652,
+      "Ag": 0.05207431958649652,
+      "Ap": 0.05207431958649652,
+      "Bd": 0.035061831546234434,
+      "Bg": 0.035061831546234434,
+      "Bp": 0.035061831546234434,
+      "Sd": 0.025250926934246732,
+      "Sg": 0.025250926934246732,
+      "Sp": 0.025250926934246732,
+      "Td": 0.056069877845124495,
+      "Tg": 0.056069877845124495,
+      "Tp": 0.056069877845124495,
+      "Xd": 0.026782297283777512,
+      "Xg": 0.026782297283777512,
+      "Xp": 0.026782297283777512,
+      "factual": 0.8239991817136906,
+      "mismatch": 1.2479362201125335,
+      "oracle": 0.025250926934246732,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Ag",
+          "Sg",
+          "Bd"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Ag",
+        "selected": "Bd"
+      },
+      "formula": {
+        "candidates": [
+          "Ag",
+          "Tg",
+          "Bd"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Ag",
+        "selected": "Bd"
+      },
+      "random": {
+        "candidates": [
+          "Bd",
+          "Tg",
+          "skip"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "skip"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "skip",
+          "Bd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "skip"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.061738638858843675,
+      "Ag": 0.20022082750865886,
+      "Ap": 0.061738638858843675,
+      "Bd": 0.05718830405293949,
+      "Bg": 0.18906511561403452,
+      "Bp": 0.05718830405293949,
+      "Sd": 0.025679766466915537,
+      "Sg": 0.16587886317446635,
+      "Sp": 0.025679766466915537,
+      "Td": 0.05622234089107556,
+      "Tg": 0.19470452954089076,
+      "Tp": 0.05622234089107556,
+      "Xd": 0.02802427897109755,
+      "Xg": 0.16760499207046586,
+      "Xp": 0.02802427897109755,
+      "factual": 0.9380135322959843,
+      "mismatch": 0.8278848227938731,
+      "oracle": 0.025679766466915537,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Bd",
+          "Ad",
+          "Ag"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Bd",
+        "selected": "Bd"
+      },
+      "formula": {
+        "candidates": [
+          "Bd",
+          "Ad",
+          "Ag"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Bd",
+        "selected": "Bd"
+      },
+      "random": {
+        "candidates": [
+          "Bd",
+          "Ag",
+          "Ad"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Bd"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "skip",
+          "Bd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 10,
+    "loss": {
+      "Ad": 1.280756357908674,
+      "Ag": 0.8714979001893713,
+      "Ap": 1.208938894921687,
+      "Bd": 1.1678438851683943,
+      "Bg": 1.0485587696085783,
+      "Bp": 1.0205643317130195,
+      "Sd": 1.2077481523810498,
+      "Sg": 0.8967738463696462,
+      "Sp": 0.8577942553152641,
+      "Td": 1.3609941818446265,
+      "Tg": 0.8714979001893713,
+      "Tp": 1.0224137204959445,
+      "Xd": 1.1941701335886663,
+      "Xg": 0.8958747201814775,
+      "Xp": 0.8463015994798813,
+      "factual": 0.9690133785756526,
+      "mismatch": 0.8386525899075884,
+      "oracle": 0.4672298912862923,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Bd",
+          "Td",
+          "Sg"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Bd",
+        "selected": "Sg"
+      },
+      "formula": {
+        "candidates": [
+          "Bd",
+          "Bg",
+          "Sg"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Bd",
+        "selected": "Bg"
+      },
+      "random": {
+        "candidates": [
+          "Sg",
+          "Bg",
+          "Xd"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Sp",
+        "selected": "Xd"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Sg",
+          "Bg"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 11,
+    "loss": {
+      "Ad": 1.2621346659045047,
+      "Ag": 0.9508620011722264,
+      "Ap": 1.0309700732768547,
+      "Bd": 1.2458184160793626,
+      "Bg": 0.93499250731156,
+      "Bp": 1.2086621161586806,
+      "Sd": 1.2370899709213752,
+      "Sg": 0.850032587170898,
+      "Sp": 0.9537879471584798,
+      "Td": 1.3260903865711282,
+      "Tg": 0.7722230969441336,
+      "Tp": 1.1261646762830197,
+      "Xd": 1.2190026280277595,
+      "Xg": 0.8577649804848979,
+      "Xp": 0.9310696622710211,
+      "factual": 0.5885890343773094,
+      "mismatch": 1.3233068812184203,
+      "oracle": 0.5898753152726576,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Sg",
+          "Sp",
+          "Tp"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sg",
+        "selected": "Tp"
+      },
+      "formula": {
+        "candidates": [
+          "Bg",
+          "Ag",
+          "Tp"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Bg",
+        "selected": "Tp"
+      },
+      "random": {
+        "candidates": [
+          "Tp",
+          "Ag",
+          "Td"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Tp"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Tp",
+          "Ag"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Tp"
+      }
+    },
+    "invalid_count": 10,
+    "loss": {
+      "Ad": 1.2577693368419773,
+      "Ag": 1.1358409327949957,
+      "Ap": 1.393610269636973,
+      "Bd": 1.2211084527127198,
+      "Bg": 0.690380490289498,
+      "Bp": 0.9114889430022178,
+      "Sd": 1.2330050490416338,
+      "Sg": 0.6833397607841547,
+      "Sp": 0.9163448098257885,
+      "Td": 1.2628576563197345,
+      "Tg": 0.9089601338081187,
+      "Tp": 1.171817790127853,
+      "Xd": 1.2668753772374555,
+      "Xg": 0.6630339329226336,
+      "Xp": 0.9299093101600888,
+      "factual": 1.421819129433493,
+      "mismatch": 1.4730426297516062,
+      "oracle": 0.4585936883788357,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Tp",
+          "Xp",
+          "Tg"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Tp",
+        "selected": "Xp"
+      },
+      "formula": {
+        "candidates": [
+          "Tp",
+          "Tg",
+          "Sg"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Tp",
+        "selected": "Tp"
+      },
+      "random": {
+        "candidates": [
+          "Tg",
+          "Tp",
+          "Sg"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Sp",
+        "selected": "Tp"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Tp",
+          "Tg"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 4,
+    "loss": {
+      "Ad": 0.6017047023431701,
+      "Ag": 0.06883076653780326,
+      "Ap": 0.06883076653780326,
+      "Bd": 0.5962843298068988,
+      "Bg": 0.9482071534451498,
+      "Bp": 0.9482071534451498,
+      "Sd": 0.5845395853740926,
+      "Sg": 0.24678835887554457,
+      "Sp": 0.24678835887554457,
+      "Td": 0.5990805077992599,
+      "Tg": 0.06620657199389302,
+      "Tp": 0.06620657199389302,
+      "Xd": 0.5826313927204713,
+      "Xg": 0.26865589604067314,
+      "Xp": 0.26865589604067314,
+      "factual": 1.3918614893045504,
+      "mismatch": 1.2683541395662743,
+      "oracle": 0.05166564956872576,
+      "skip": 0.9999999999999999
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Xp",
+          "Bp",
+          "Sd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Xp",
+        "selected": "Xp"
+      },
+      "formula": {
+        "candidates": [
+          "Tp",
+          "skip",
+          "Sd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Tp",
+        "selected": "Tp"
+      },
+      "random": {
+        "candidates": [
+          "Sd",
+          "skip",
+          "Xp"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Xp"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Sd",
+          "skip"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 9,
+    "loss": {
+      "Ad": 1.1137012192079365,
+      "Ag": 0.7297296812432663,
+      "Ap": 0.8911119549948416,
+      "Bd": 1.0462094852418962,
+      "Bg": 0.9301408646943029,
+      "Bp": 1.0132498570699564,
+      "Sd": 1.0585102938461706,
+      "Sg": 0.7722036275462739,
+      "Sp": 0.7904409635513673,
+      "Td": 1.0771467709363498,
+      "Tg": 0.7297296812432663,
+      "Tp": 0.8538655243168478,
+      "Xd": 1.096988481149308,
+      "Xg": 0.7630697575605737,
+      "Xp": 0.8110029100775236,
+      "factual": 1.5159805375440125,
+      "mismatch": 1.2568699112835369,
+      "oracle": 0.460125101380126,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Xp",
+          "Xg",
+          "Bd"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Xp",
+        "selected": "Xp"
+      },
+      "formula": {
+        "candidates": [
+          "Tp",
+          "Sp",
+          "Bd"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Tp",
+        "selected": "Sp"
+      },
+      "random": {
+        "candidates": [
+          "Bd",
+          "Sp",
+          "Tp"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Tp",
+          "Bd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 6,
+    "loss": {
+      "Ad": 0.7175882234580616,
+      "Ag": 0.45723499718686444,
+      "Ap": 0.4433898373288572,
+      "Bd": 0.7179918170112565,
+      "Bg": 0.6790152614597954,
+      "Bp": 0.8363103691184058,
+      "Sd": 0.6916582600970839,
+      "Sg": 0.48618543195581726,
+      "Sp": 0.510264084965068,
+      "Td": 0.7346374926757829,
+      "Tg": 0.6762930303715916,
+      "Tp": 0.8529560447829321,
+      "Xd": 0.6714585999329235,
+      "Xg": 0.47930315109475286,
+      "Xp": 0.4968701605256983,
+      "factual": 0.9440743835988534,
+      "mismatch": 0.9931835133151946,
+      "oracle": 0.3092048300634421,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Xp",
+          "Tp",
+          "Td"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Xp",
+        "selected": "Xp"
+      },
+      "formula": {
+        "candidates": [
+          "Sp",
+          "Sg",
+          "Td"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "random": {
+        "candidates": [
+          "Td",
+          "Xg",
+          "Sg"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Xg"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Sg",
+          "Td"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.29774364841135165,
+      "Ag": 0.23427771888561802,
+      "Ap": 0.23427771888561802,
+      "Bd": 0.31959100170095683,
+      "Bg": 0.18237626798348652,
+      "Bp": 0.18237626798348652,
+      "Sd": 0.23073734629117096,
+      "Sg": 0.10597952820795005,
+      "Sp": 0.10597952820795005,
+      "Td": 0.3015530598950211,
+      "Tg": 0.1643383261775508,
+      "Tp": 0.1643383261775508,
+      "Xd": 0.17970920222860462,
+      "Xg": 0.044149818356427506,
+      "Xp": 0.044149818356427506,
+      "factual": 1.078725919623804,
+      "mismatch": 0.9221313368401862,
+      "oracle": 0.10597952820795005,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Xp",
+          "Sp",
+          "skip"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Xp",
+        "selected": "Sp"
+      },
+      "formula": {
+        "candidates": [
+          "Sp",
+          "skip",
+          "Bp"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "random": {
+        "candidates": [
+          "skip",
+          "Bp",
+          "Tp"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Tp"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "skip",
+          "Bp"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.16669821767580562,
+      "Ag": 0.16669821767580562,
+      "Ap": 0.16669821767580562,
+      "Bd": 0.11137116764788248,
+      "Bg": 0.11137116764788248,
+      "Bp": 0.11137116764788248,
+      "Sd": 0.08103066580347329,
+      "Sg": 0.08103066580347329,
+      "Sp": 0.08103066580347329,
+      "Td": 0.12591520077919302,
+      "Tg": 0.12591520077919302,
+      "Tp": 0.12591520077919302,
+      "Xd": 0.0313737153917843,
+      "Xg": 0.0313737153917843,
+      "Xp": 0.0313737153917843,
+      "factual": 1.0730152217857878,
+      "mismatch": 0.8412888476147725,
+      "oracle": 0.08103066580347329,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Sp",
+          "Xp",
+          "Ap"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "formula": {
+        "candidates": [
+          "Sp",
+          "Ap",
+          "Sd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "random": {
+        "candidates": [
+          "Ap",
+          "Sp",
+          "Sd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Ap",
+          "Sd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.5068422283767929,
+      "Ag": 0.42725596021467904,
+      "Ap": 0.31692424734540336,
+      "Bd": 0.48456505680424955,
+      "Bg": 0.46325547480539,
+      "Bp": 0.32500881893103656,
+      "Sd": 0.46813321348251125,
+      "Sg": 0.27642837032350903,
+      "Sp": 0.1441012092096041,
+      "Td": 0.5137067179698392,
+      "Tg": 0.43147925079497945,
+      "Tp": 0.2932325949206261,
+      "Xd": 0.4506789195431539,
+      "Xg": 0.18692257567024598,
+      "Xp": 0.04584424116143949,
+      "factual": 1.0420358169788007,
+      "mismatch": 0.6488633682784422,
+      "oracle": 0.1441012092096041,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Sp",
+          "Xp",
+          "Bp"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Sp",
+        "selected": "Xp"
+      },
+      "formula": {
+        "candidates": [
+          "Sp",
+          "Bp",
+          "Ap"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Ap"
+      },
+      "random": {
+        "candidates": [
+          "Sp",
+          "Bp",
+          "Ap"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Ap"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Bp",
+          "Ap"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Ap"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.3807399437325894,
+      "Ag": 0.23169965990311123,
+      "Ap": 0.23169965990311123,
+      "Bd": 0.35359014635778446,
+      "Bg": 0.14965690173857532,
+      "Bp": 0.14965690173857532,
+      "Sd": 0.33909323384121437,
+      "Sg": 0.09499275969640245,
+      "Sp": 0.09499275969640245,
+      "Td": 0.3359248954209743,
+      "Tg": 0.1868846115914962,
+      "Tp": 0.1868846115914962,
+      "Xd": 0.30448586418596496,
+      "Xg": 0.026730847424939117,
+      "Xp": 0.026730847424939117,
+      "factual": 0.8823904455816469,
+      "mismatch": 1.200137691193321,
+      "oracle": 0.09499275969640245,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Xp",
+          "Sp",
+          "Bp"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Xp",
+        "selected": "Bp"
+      },
+      "formula": {
+        "candidates": [
+          "Ap",
+          "Bp",
+          "Xd"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Ap",
+        "selected": "Bp"
+      },
+      "random": {
+        "candidates": [
+          "Bp",
+          "Xd",
+          "Tp"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Bp"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Bp",
+          "Xd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Bp"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.26099471805416624,
+      "Ag": 0.31191865053166995,
+      "Ap": 0.19500809580778244,
+      "Bd": 0.2444143870031584,
+      "Bg": 0.24101931532038576,
+      "Bp": 0.114175052738282,
+      "Sd": 0.20094610014292,
+      "Sg": 0.20847142162600085,
+      "Sp": 0.0754793903359999,
+      "Td": 0.2254164664815647,
+      "Tg": 0.27634039895906837,
+      "Tp": 0.15942984423518086,
+      "Xd": 0.17709293371584559,
+      "Xg": 0.16515240166949305,
+      "Xp": 0.036389361996700696,
+      "factual": 1.236014971684393,
+      "mismatch": 0.9043820839681737,
+      "oracle": 0.0754793903359999,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Bp",
+          "Xp",
+          "Ad"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Bp",
+        "selected": "Xp"
+      },
+      "formula": {
+        "candidates": [
+          "Bp",
+          "Bg",
+          "Ad"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Bp",
+        "selected": "Bp"
+      },
+      "random": {
+        "candidates": [
+          "Ad",
+          "Xg",
+          "Ag"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Xg"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Sd",
+          "Ad"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 0,
+    "loss": {
+      "Ad": 0.40482480424180894,
+      "Ag": 0.21434843821355815,
+      "Ap": 0.21434843821355815,
+      "Bd": 0.37529444717863286,
+      "Bg": 0.21154316667215317,
+      "Bp": 0.21154316667215317,
+      "Sd": 0.3382426792276344,
+      "Sg": 0.07782567243230709,
+      "Sp": 0.07782567243230709,
+      "Td": 0.41569137031646963,
+      "Tg": 0.2390992260598135,
+      "Tp": 0.2390992260598135,
+      "Xd": 0.31485442097974053,
+      "Xg": 0.052748417386278994,
+      "Xp": 0.052748417386278994,
+      "factual": 1.0767611063213853,
+      "mismatch": 0.8784988545896387,
+      "oracle": 0.07782567243230709,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Xp",
+          "Sp",
+          "Sd"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Xp",
+        "selected": "Sp"
+      },
+      "formula": {
+        "candidates": [
+          "Bp",
+          "Tp",
+          "Sd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Bp",
+        "selected": "Bp"
+      },
+      "random": {
+        "candidates": [
+          "Sd",
+          "Tp",
+          "Ag"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Ag"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Sd",
+          "Tp"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 11,
+    "loss": {
+      "Ad": 1.2124764812241395,
+      "Ag": 1.298904333733501,
+      "Ap": 1.514825307232481,
+      "Bd": 1.0249418883006571,
+      "Bg": 0.8917668411122989,
+      "Bp": 0.9340828472066544,
+      "Sd": 1.0711887402564986,
+      "Sg": 0.9420324024894553,
+      "Sp": 1.0580042948324306,
+      "Td": 1.0310923490704373,
+      "Tg": 0.9867221369567426,
+      "Tp": 1.0290381430510982,
+      "Xd": 1.6914720274693413,
+      "Xg": 1.5041394309998675,
+      "Xp": 1.994336819083215,
+      "factual": 1.0115329027870053,
+      "mismatch": 1.0851277768929424,
+      "oracle": 0.7560440423146048,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Sp",
+          "Xp",
+          "Tp"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "formula": {
+        "candidates": [
+          "Bp",
+          "Tp",
+          "Tg"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Bp",
+        "selected": "Bp"
+      },
+      "random": {
+        "candidates": [
+          "Tp",
+          "Tg",
+          "Bp"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Sp",
+        "selected": "Bp"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Tp",
+          "Tg"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 9,
+    "loss": {
+      "Ad": 1.0698076165380128,
+      "Ag": 1.0338667250193818,
+      "Ap": 1.3840956445987393,
+      "Bd": 1.1106419147376805,
+      "Bg": 0.8948447477995474,
+      "Bp": 0.7664073551432439,
+      "Sd": 1.0638307375744627,
+      "Sg": 0.8989951589818175,
+      "Sp": 0.8644473369168727,
+      "Td": 1.0219179476965938,
+      "Tg": 0.8228248018495795,
+      "Tp": 0.6776833881021573,
+      "Xd": 1.5128582981116094,
+      "Xg": 1.2204861792904629,
+      "Xp": 1.467067577824276,
+      "factual": 0.970398602444665,
+      "mismatch": 1.009722791274214,
+      "oracle": 0.519185063907692,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Sp",
+          "Ap",
+          "Ag"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "formula": {
+        "candidates": [
+          "Bp",
+          "Bg",
+          "Ag"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Bp",
+        "selected": "Bp"
+      },
+      "random": {
+        "candidates": [
+          "Ag",
+          "Ad",
+          "Xg"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Ag"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Xp",
+          "Ag"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Xp"
+      }
+    },
+    "invalid_count": 11,
+    "loss": {
+      "Ad": 1.3371497517856974,
+      "Ag": 1.3555798547422622,
+      "Ap": 1.6397521462061806,
+      "Bd": 1.2391994513784936,
+      "Bg": 1.0969611785332662,
+      "Bp": 1.1641234165463488,
+      "Sd": 1.260514300001336,
+      "Sg": 1.0873308675118671,
+      "Sp": 1.1637650997610174,
+      "Td": 1.260057966457856,
+      "Tg": 1.278488069414421,
+      "Tp": 1.4507599704554057,
+      "Xd": 1.8730320228819832,
+      "Xg": 1.5071090611026545,
+      "Xp": 2.085607237088081,
+      "factual": 1.0160608064401262,
+      "mismatch": 0.7912338530048976,
+      "oracle": 0.7408575775400511,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Sp",
+          "Bp",
+          "Sg"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "formula": {
+        "candidates": [
+          "Bp",
+          "Xp",
+          "Sg"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Bp",
+        "selected": "Sg"
+      },
+      "random": {
+        "candidates": [
+          "Bp",
+          "Sg",
+          "Xp"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sg"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Bp",
+          "Sg"
+        ],
+        "failed_nonparent": 1,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 10,
+    "loss": {
+      "Ad": 1.247047446437079,
+      "Ag": 1.035161135749813,
+      "Ap": 1.2250511581363253,
+      "Bd": 1.2633027368163972,
+      "Bg": 0.9317061854960941,
+      "Bp": 1.0930201682317475,
+      "Sd": 1.2244987239434941,
+      "Sg": 0.8546881812318384,
+      "Sp": 0.9151382111064051,
+      "Td": 1.2595955473389178,
+      "Tg": 0.7605149366441856,
+      "Tp": 0.7573218423186369,
+      "Xd": 1.7833890260408987,
+      "Xg": 0.9050103709083669,
+      "Xp": 1.6626494552101236,
+      "factual": 0.9025982939729608,
+      "mismatch": 0.6805293523927737,
+      "oracle": 0.497726294979719,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Sp",
+          "Bp",
+          "Bd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      },
+      "formula": {
+        "candidates": [
+          "Sg",
+          "skip",
+          "Bd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sg",
+        "selected": "Sg"
+      },
+      "random": {
+        "candidates": [
+          "Bd",
+          "Sg",
+          "Td"
+        ],
+        "failed_nonparent": 3,
+        "parent": "Sp",
+        "selected": "Sg"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "Sg",
+          "Bd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sp",
+        "selected": "Sp"
+      }
+    },
+    "invalid_count": 6,
+    "loss": {
+      "Ad": 0.8803370996608141,
+      "Ag": 0.7267153396948611,
+      "Ap": 0.8036939909299948,
+      "Bd": 0.9238780244800859,
+      "Bg": 0.8986517568642703,
+      "Bp": 0.7628954034607058,
+      "Sd": 0.8848469233968176,
+      "Sg": 0.4170422993020328,
+      "Sp": 0.337540730707318,
+      "Td": 0.8803370996608141,
+      "Tg": 0.5455437576232597,
+      "Tp": 0.4097874042196951,
+      "Xd": 0.8584889329361374,
+      "Xg": 0.7412810575914188,
+      "Xp": 0.6751175524089448,
+      "factual": 0.9917020404875085,
+      "mismatch": 0.9754967323485139,
+      "oracle": 0.1232160720824601,
+      "skip": 1.0
+    }
+  },
+  {
+    "edit": {
+      "carry": {
+        "candidates": [
+          "Sp",
+          "Sg",
+          "Bd"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Sp",
+        "selected": "Bd"
+      },
+      "formula": {
+        "candidates": [
+          "Sg",
+          "Ag",
+          "Bd"
+        ],
+        "failed_nonparent": 2,
+        "parent": "Sg",
+        "selected": "Bd"
+      },
+      "random": {
+        "candidates": [
+          "Bd",
+          "Ag",
+          "skip"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Sp",
+        "selected": "Bd"
+      },
+      "wipe": {
+        "candidates": [
+          "Sp",
+          "skip",
+          "Bd"
+        ],
+        "failed_nonparent": 0,
+        "parent": "Sp",
+        "selected": "Bd"
+      }
+    },
+    "invalid_count": 11,
+    "loss": {
+      "Ad": 1.3160562516017558,
+      "Ag": 1.0519920055754848,
+      "Ap": 1.2351361159987706,
+      "Bd": 1.121000216232274,
+      "Bg": 1.1256625706308339,
+      "Bp": 1.5351212790708288,
+      "Sd": 1.2078550098697598,
+      "Sg": 0.95503886969283,
+      "Sp": 1.1443148034992523,
+      "Td": 1.3160562516017558,
+      "Tg": 0.8688546329222504,
+      "Tp": 1.0841579698186203,
+      "Xd": 1.2915133597464112,
+      "Xg": 1.041616716488209,
+      "Xp": 1.7650360990746172,
+      "factual": 1.0698058232910763,
+      "mismatch": 0.9771003368712555,
+      "oracle": 0.6442717884253721,
+      "skip": 1.0
+    }
+  }
+]

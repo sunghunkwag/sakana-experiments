@@ -1,0 +1,6 @@
+{"seed": 706, "arm": "RR11", "params": 3433, "steps": 80, "train_seconds": 2.0345577970000477, "accuracy": {"32": {"clean": 0.4140625, "noise": 0.37890625, "n": 256}, "48": {"clean": 0.359375, "noise": 0.30859375, "n": 256}}}
+{"seed": 706, "arm": "RRq1", "params": 3433, "steps": 80, "train_seconds": 1.830191990000003, "accuracy": {"32": {"clean": 0.51953125, "noise": 0.4296875, "n": 256}, "48": {"clean": 0.359375, "noise": 0.3671875, "n": 256}}}
+{"seed": 706, "arm": "RR1q", "params": 3433, "steps": 80, "train_seconds": 1.9210848570000394, "accuracy": {"32": {"clean": 0.4140625, "noise": 0.33203125, "n": 256}, "48": {"clean": 0.07421875, "noise": 0.15625, "n": 256}}}
+{"seed": 706, "arm": "RRqq", "params": 3433, "steps": 80, "train_seconds": 1.9747080479999681, "accuracy": {"32": {"clean": 0.6640625, "noise": 0.61328125, "n": 256}, "48": {"clean": 0.46875, "noise": 0.484375, "n": 256}}}
+{"seed": 706, "arm": "MEM1", "params": 3433, "steps": 80, "train_seconds": 1.476189006000027, "accuracy": {"32": {"clean": 0.73046875, "noise": 0.51953125, "n": 256}, "48": {"clean": 0.65234375, "noise": 0.41796875, "n": 256}}}
+{"seed": 706, "arm": "MEMq", "params": 3433, "steps": 80, "train_seconds": 1.4604070770000135, "accuracy": {"32": {"clean": 0.73046875, "noise": 0.62890625, "n": 256}, "48": {"clean": 0.76171875, "noise": 0.5859375, "n": 256}}}

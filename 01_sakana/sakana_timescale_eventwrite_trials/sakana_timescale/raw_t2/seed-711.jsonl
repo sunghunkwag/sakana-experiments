@@ -1,0 +1,6 @@
+{"seed": 711, "arm": "MEMevent", "params": 3433, "steps": 80, "train_seconds": 3.7084836429999655, "accuracy": {"32": {"clean": 0.109375, "noise": 0.109375, "n": 256}, "48": {"clean": 0.10546875, "noise": 0.10546875, "n": 256}}}
+{"seed": 711, "arm": "MEMsham", "params": 3433, "steps": 80, "train_seconds": 3.6473133349999785, "accuracy": {"32": {"clean": 0.109375, "noise": 0.109375, "n": 256}, "48": {"clean": 0.10546875, "noise": 0.10546875, "n": 256}}}
+{"seed": 711, "arm": "MEMfixed", "params": 3433, "steps": 80, "train_seconds": 3.4715420310000127, "accuracy": {"32": {"clean": 0.109375, "noise": 0.109375, "n": 256}, "48": {"clean": 0.10546875, "noise": 0.10546875, "n": 256}}}
+{"seed": 711, "arm": "RRevent", "params": 3433, "steps": 80, "train_seconds": 4.6341732319999664, "accuracy": {"32": {"clean": 0.109375, "noise": 0.109375, "n": 256}, "48": {"clean": 0.10546875, "noise": 0.10546875, "n": 256}}}
+{"seed": 711, "arm": "RRsham", "params": 3433, "steps": 80, "train_seconds": 3.283441071000084, "accuracy": {"32": {"clean": 0.109375, "noise": 0.109375, "n": 256}, "48": {"clean": 0.10546875, "noise": 0.10546875, "n": 256}}}
+{"seed": 711, "arm": "RRfixed", "params": 3433, "steps": 80, "train_seconds": 3.356511674999979, "accuracy": {"32": {"clean": 0.109375, "noise": 0.109375, "n": 256}, "48": {"clean": 0.10546875, "noise": 0.10546875, "n": 256}}}

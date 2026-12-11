@@ -1,0 +1,67 @@
+{
+  "all": {
+    "paired_carry": 39.915464703496696,
+    "paired_wipe": 37.332816654944494,
+    "absolute_carry": 38.91186356218828,
+    "context_frozen": 39.316545819104775,
+    "oracle": 48.076768074013245
+  },
+  "early": {
+    "paired_carry": 43.096524672203195,
+    "paired_wipe": 39.238625472523026,
+    "absolute_carry": 42.62648032468733,
+    "context_frozen": 42.679224378545484,
+    "oracle": 55.64068331233867
+  },
+  "late": {
+    "paired_carry": 36.73440473479019,
+    "paired_wipe": 35.42700783736596,
+    "absolute_carry": 35.197246799689225,
+    "context_frozen": 35.953867259664065,
+    "oracle": 40.512852835687816
+  },
+  "headroom": 8.76022225490847,
+  "by_parent": {
+    "0": {
+      "paired_carry": 24.76850487363494,
+      "paired_wipe": 17.02056072797834,
+      "absolute_carry": 21.634534144592248,
+      "context_frozen": 24.502654505659628,
+      "oracle": 29.73402295194733
+    },
+    "1": {
+      "paired_carry": 55.24023121977817,
+      "paired_wipe": 55.24023121977817,
+      "absolute_carry": 55.363398524895615,
+      "context_frozen": 48.16666081899597,
+      "oracle": 59.42825587900691
+    },
+    "2": {
+      "paired_carry": 39.73765801707697,
+      "paired_wipe": 39.73765801707697,
+      "absolute_carry": 39.73765801707697,
+      "context_frozen": 45.28032213265872,
+      "oracle": 55.068025391085506
+    }
+  },
+  "ledger": {
+    "paired_carry": {
+      "fit": 216,
+      "failed": 78
+    },
+    "paired_wipe": {
+      "fit": 216,
+      "failed": 81
+    },
+    "absolute_carry": {
+      "fit": 216,
+      "failed": 78
+    },
+    "context_frozen": {
+      "fit": 216,
+      "failed": 77
+    }
+  },
+  "noops_syntactic": 0,
+  "actual_fits_per_phase": 360
+}

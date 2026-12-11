@@ -1,0 +1,2 @@
+# T20 controlled synthetic experiment
+Python 3.12, NumPy 2.3.5, CPU PyTorch 2.15.0. Run bash reproduce.sh; optionally set UPSTREAM to a parent of two pinned repos cmm/ and plastic/. The pilot runs first and the audit stays closed unless the frozen criterion is satisfied. The protocol, scripts and trace document a local experimental adapter; it is not a result of SakanaAI. Each acquired scalar uses one fixed precision; the read count does not represent a guarantee about physical transactions.

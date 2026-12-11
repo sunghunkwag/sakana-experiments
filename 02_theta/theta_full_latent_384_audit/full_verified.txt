@@ -1,0 +1,1 @@
+Audit verified: raw paired counts, means, wins, 72 exact gradients and 145 decoder forwards per Theta arm, and full-space displacement outside the eight-dimensional chart.

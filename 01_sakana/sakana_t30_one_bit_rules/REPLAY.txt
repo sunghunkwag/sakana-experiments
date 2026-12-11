@@ -1,0 +1,2 @@
+All 4,096 one-bit program/history pairs agree with the sequential interpretation.
+Seed 991 byte exact (cmp success)

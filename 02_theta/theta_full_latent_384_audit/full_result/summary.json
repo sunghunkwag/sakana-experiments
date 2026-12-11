@@ -1,0 +1,158 @@
+{
+  "seeds": [
+    5411,
+    5412,
+    5413,
+    5414,
+    5415,
+    5416,
+    5417,
+    5418,
+    5419,
+    5420,
+    5421,
+    5422
+  ],
+  "means": {
+    "dense": {
+      "old": 0.2641880137541645,
+      "new_early": 0.4004009967785859,
+      "new_late": 0.44476192503032447,
+      "return_early": 0.29707182135385307,
+      "return_late": 0.3551666749023179
+    },
+    "frozen": {
+      "old": 0.24345483016422106,
+      "new_early": 0.4499774389520865,
+      "new_late": 0.7079712041761889,
+      "return_early": 0.23240601275440229,
+      "return_late": 0.3281286819907225
+    },
+    "raw_full": {
+      "old": 0.24451447358334624,
+      "new_early": 0.43835510663557753,
+      "new_late": 0.6845831123684296,
+      "return_early": 0.2416054250108003,
+      "return_late": 0.34951464995378106
+    },
+    "tuned_full": {
+      "old": 0.2560819866102488,
+      "new_early": 0.4465243042288503,
+      "new_late": 0.6740217311351823,
+      "return_early": 0.27114661159832193,
+      "return_late": 0.3408757366917252
+    },
+    "tuned_eight": {
+      "old": 0.25106466685722895,
+      "new_early": 0.4444124903271717,
+      "new_late": 0.6452835671426663,
+      "return_early": 0.2514918710495472,
+      "return_late": 0.32158007237239405
+    }
+  },
+  "contrasts": {
+    "dense": {
+      "wins": 3,
+      "relative": -0.11519278878261563,
+      "paired_ci": [
+        -0.09727508934539379,
+        -0.002090381018662652
+      ]
+    },
+    "tuned_eight": {
+      "wins": 6,
+      "relative": -0.0047519229266572705,
+      "paired_ci": [
+        -0.026015056619494888,
+        0.021474976169312907
+      ]
+    },
+    "raw_full": {
+      "wins": 5,
+      "relative": -0.018636026978155362,
+      "paired_ci": [
+        -0.022854101044208677,
+        0.006482018754301845
+      ]
+    }
+  },
+  "diag": {
+    "dense": {
+      "seconds": 0.012038749999987886,
+      "mean_exact_minus_tangent": null,
+      "gradient_checks": []
+    },
+    "frozen": {
+      "seconds": 0.00983963099997709,
+      "mean_exact_minus_tangent": null,
+      "gradient_checks": []
+    },
+    "raw_full": {
+      "seconds": 20.168970347000027,
+      "decoded_calls_total": 145,
+      "online_backward_calls": 72,
+      "coordinates": 384,
+      "shape": [
+        3,
+        128
+      ],
+      "minimum_coordinates_moved": 379,
+      "median_coordinates_moved": 384.0,
+      "max_coordinates_moved": 384,
+      "cap_rate": 0.0023148148148148147,
+      "realized_over_target_norm_percentiles": [
+        0.7825403451919556,
+        0.9858109951019287,
+        1.147569876909256
+      ],
+      "mean_final_z_distance": 1.2771629095077515,
+      "mean_latent_step": 0.10536984735302178,
+      "outside_eight_chart_fraction": 0.9392227530479431
+    },
+    "tuned_full": {
+      "seconds": 16.936925374999987,
+      "decoded_calls_total": 145,
+      "online_backward_calls": 72,
+      "coordinates": 384,
+      "shape": [
+        3,
+        128
+      ],
+      "minimum_coordinates_moved": 381,
+      "median_coordinates_moved": 384.0,
+      "max_coordinates_moved": 384,
+      "cap_rate": 0.0,
+      "realized_over_target_norm_percentiles": [
+        0.7858412355184555,
+        0.978350818157196,
+        1.1229401469230649
+      ],
+      "mean_final_z_distance": 0.8097982406616211,
+      "mean_latent_step": 0.10409901071344158,
+      "outside_eight_chart_fraction": 0.9477746486663818
+    },
+    "tuned_eight": {
+      "seconds": 21.703216749000035,
+      "decoded_calls_total": 145,
+      "online_backward_calls": 72,
+      "coordinates": 384,
+      "shape": [
+        3,
+        128
+      ],
+      "minimum_coordinates_moved": 383,
+      "median_coordinates_moved": 384.0,
+      "max_coordinates_moved": 384,
+      "cap_rate": 0.7604166666666666,
+      "realized_over_target_norm_percentiles": [
+        0.25219453275203707,
+        0.6450993418693542,
+        1.012844121456146
+      ],
+      "mean_final_z_distance": 3.121427536010742,
+      "mean_latent_step": 0.7014808823975424
+    }
+  },
+  "gate": false,
+  "step_loops_wall_seconds": 59.775178112999924
+}
